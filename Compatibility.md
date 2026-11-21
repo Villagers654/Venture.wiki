@@ -17,7 +17,7 @@ Results are listed separately for each system Venture runs on. They can vary wit
 | ❌ | Does not work. Usually an online login, anticheat or store check that needs a real Quest; Venture doesn't bypass those. |
 | Untested | Nobody has reported it on that system yet. |
 
-A ✅ comes from our own tests, players' debug reports, or a fixed issue with nothing still open about it. One player's problem on one PC doesn't make a game ⚠️ when it runs for everyone else.
+A ✅ comes from our own tests, players' debug reports, or community contributions.
 
 ## Games from the Meta Quest Store
 
@@ -173,17 +173,24 @@ A ✅ comes from our own tests, players' debug reports, or a fixed issue with no
 | [World of Mechs](https://www.meta.com/experiences/4017841368311255/) | Meta Quest Store | Untested | ✅ | Untested | Untested | Yes |
 | [Yeeps](https://www.meta.com/experiences/7276525889052788/) | Meta Quest Store; 2.33.1 | ❌ | ❌ | ❌ | ❌ | Yes |
 
-## Sideloaded games
+## Community Software
 
-| Game | Build tested | Windows | Linux | Steam Frame | Android | Quest exclusive? |
+Ports, emulators and mods built by the community. Quest exclusive describes the version listed here: a Quest-only port is Yes even if a different port exists for other headsets.
+
+| Software | Build tested | Windows | Linux | Steam Frame | Android | Quest exclusive? |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Lambda1VR](https://github.com/DrBeef/Lambda1VR) | SideQuest | ✅ | Untested | Untested | Untested | No |
+| [Beat Saber mods (Scotland2 mod loader)](https://github.com/sc2ad/scotland2) | Beat Saber 1.40.8 | ✅ | Untested | Untested | Untested | Yes |
+| [CitraVR](https://github.com/amwatson/CitraVR) | GitHub | ❌ | ❌ | ❌ | Untested | Yes |
+| [Lambda1VR](https://github.com/DrBeef/Lambda1VR) | SideQuest | ✅ | Untested | Untested | Untested | Yes |
+| Max Payne 1 VR | APK | ❌ | ❌ | ❌ | Untested | Yes |
 | [Prey VR](https://github.com/lvonasek/PreyVR) | SideQuest | ✅ | Untested | Untested | Untested | No |
-| [Quake3Quest](https://github.com/Team-Beef-Studios/ioq3quest) | SideQuest | ✅ | Untested | Untested | Untested | No |
+| [Quake3Quest](https://github.com/Team-Beef-Studios/ioq3quest) | SideQuest | ✅ | Untested | Untested | Untested | Yes |
+| [Red Dead Redemption VR (RDRVR)](https://github.com/Disonomouss/RDRVR) | APK | ❌ | ❌ | ❌ | Untested | Yes |
+| The Simpsons: Hit & Run VR | APK | ✅ | Untested | Untested | Untested | Yes |
 
 ## What “Quest exclusive” means here
 
-**Yes** means the title was available only on Meta's platforms (Quest, and Rift on PC), though it may also have versions on non-PC consoles. **No** means it also received an official PC VR release for another headset platform. Fan ports of PC games (the sideloaded table) are No. This is separate from whether Venture runs the game's Quest build, which it always does.
+**Yes** means the title was available only on Meta's platforms (Quest, and Rift on PC), though it may also have versions on non-PC consoles. **No** means it also received an official PC VR release for another headset platform.
 
 ## Imported games
 
