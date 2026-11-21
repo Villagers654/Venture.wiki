@@ -23,171 +23,167 @@ A ✅ comes from our own tests, players' debug reports, or a fixed issue with no
 
 | Game | Build tested | Windows | Linux | Steam Frame | Android | Quest exclusive? |
 | --- | --- | --- | --- | --- | --- | --- |
-| [1776](https://www.meta.com/experiences/26170503725946338/) | Meta Quest Store; 1.0.1 | ✅ | Untested | Untested | Untested | — |
-| The 7th Guest VR | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| Accounting+ | Meta Quest Store | Untested | ✅ | Untested | Untested | No |
-| After the Fall | Meta Quest Store | ⚠️ | Untested | Untested | Untested | No |
-| [Aim XR](https://www.meta.com/experiences/4245506092131005/) | Meta Quest Store; 0.9.15 | ✅ | Untested | Untested | Untested | — |
-| [Alcove](https://www.meta.com/experiences/3895528293794893/) | Meta Quest Store; 1.312 | ✅ | Untested | Untested | Untested | No |
-| [Animal Company](https://www.meta.com/experiences/7190422614401072/) | Meta Quest Store; 1.99.7.4118 | ❌ | ❌ | ❌ | ❌ | — |
+| [1776](https://www.meta.com/experiences/26170503725946338/) | Meta Quest Store; 1.0.1 | ✅ | Untested | Untested | Untested | Yes |
+| [The 7th Guest VR](https://www.meta.com/experiences/5223884527630557/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Accounting+](https://www.meta.com/experiences/1709744419154115/) | Meta Quest Store | Untested | ✅ | Untested | Untested | No |
+| [After the Fall](https://www.meta.com/experiences/2160364850746031/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | No |
+| [Aim XR](https://www.meta.com/experiences/4245506092131005/) | Meta Quest Store; 0.9.15 | ✅ | Untested | Untested | Untested | Yes |
+| [Alcove](https://www.meta.com/experiences/3895528293794893/) | Meta Quest Store; 1.312 | ✅ | Untested | Untested | Untested | Yes |
+| [Animal Company](https://www.meta.com/experiences/7190422614401072/) | Meta Quest Store; 1.99.7.4118 | ❌ | ❌ | ❌ | ❌ | No |
 | [Asgard's Wrath 2](https://www.meta.com/experiences/2603836099654226/) | Meta Quest Store; 12.1.1689309 | ✅ | ✅ | Untested | Untested | Yes |
 | [Assassin's Creed Nexus VR](https://www.meta.com/experiences/5812519008825194/) | Meta Quest Store; MAIN.450412.207706.final | ✅ | ✅ | Untested | Untested | Yes |
-| Attack on Titan VR: Unbreakable | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Attack on Titan VR: Unbreakable](https://www.meta.com/experiences/6103719433003732/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
 | [Bait!](https://www.meta.com/experiences/2082595615120854/) | Meta Quest Store; 1.19.14291 | ✅ | ✅ | Untested | Untested | Yes |
-| [Ballrs](https://www.meta.com/experiences/1355803894291047/) | Meta Quest Store; 0.4.0 | ✅ | Untested | Untested | Untested | — |
+| [Ballrs](https://www.meta.com/experiences/1355803894291047/) | Meta Quest Store; 0.4.0 | ✅ | Untested | Untested | Untested | Yes |
 | [Batman: Arkham Shadow](https://www.meta.com/experiences/3551691271620960/) | Meta Quest Store; 1.4.1 | ✅ | ✅ | Untested | Untested | Yes |
-| Battle Talent | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Battle Talent](https://www.meta.com/experiences/8752849024786000/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Beat Saber](https://www.meta.com/experiences/2448060205267927/) | Meta Quest Store; 1.45.3 | ✅ | ✅ | Untested | Untested | No |
 | [Beat Saber - Demo](https://www.meta.com/experiences/1758986534231171/) | Meta Quest Store; 0.12.2 | ✅ | Untested | Untested | Untested | No |
 | [Blaston](https://www.meta.com/experiences/2307085352735834/) | Meta Quest Store; 2.3.3.302372 | ✅ | Untested | Untested | Untested | No |
-| Bogo | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
-| The Boys VR | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Bogo](https://www.meta.com/experiences/1893756264000446/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
+| [The Boys VR](https://www.meta.com/experiences/5661258417332116/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
 | [Bulletstorm VR](https://www.meta.com/experiences/6565887093433499/) | Meta Quest Store; 1.4.1 | ✅ | Untested | Untested | Untested | No |
-| C-Smash VRS | Meta Quest Store | ⚠️ | Untested | Untested | Untested | No |
-| Cactus Cafe | Meta Quest Store | Untested | ✅ | Untested | Untested | — |
+| [C-Smash VRS](https://www.meta.com/experiences/7255247917854212/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | Yes |
 | [Cactus Cowboy - Plants at War](https://www.meta.com/experiences/5569487753065341/) | Meta Quest Store; 1.2.16 | ✅ | ✅ | Untested | Untested | No |
-| [Call of the Sea VR](https://www.meta.com/experiences/5174697242548672/) | Meta Quest Store; 2.1.2.0 | ✅ | Untested | Untested | Untested | No |
-| CapuLegacy | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
-| Cave Crave | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
-| Cities: VR | Meta Quest Store | ❌ | Untested | Untested | Untested | No |
+| [Call of the Sea VR](https://www.meta.com/experiences/5174697242548672/) | Meta Quest Store; 2.1.2.0 | ✅ | Untested | Untested | Untested | Yes |
+| [CapuLegacy](https://www.meta.com/experiences/24337477122511092/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
+| [Cave Crave](https://www.meta.com/experiences/7527722310622065/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Cities: VR](https://www.meta.com/experiences/4046879905345967/) | Meta Quest Store | ❌ | Untested | Untested | Untested | Yes |
 | [The Climb](https://www.meta.com/experiences/2376737905701576/) | Meta Quest Store; 666.0 | ✅ | Untested | Untested | Untested | Yes |
 | [The Climb 2](https://www.meta.com/experiences/2617233878395214/) | Meta Quest Store; 2.2 | ✅ | ✅ | Untested | Untested | Yes |
 | [Cooking Simulator VR](https://www.meta.com/experiences/4428409203954512/) | Meta Quest Store; 1.4.1 | ✅ | ✅ | Untested | Untested | No |
-| [Crashland](https://www.meta.com/experiences/1884760688319818/) | Meta Quest Store; 2.007 | ✅ | Untested | Untested | Untested | — |
-| Crazy Kung Fu | Meta Quest Store | Untested | ✅ | Untested | Untested | No |
-| Creed: Rise to Glory | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| Crisis Brigade 2 reloaded | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| Deadly Delivery | Meta Quest Store | ⚠️ | Untested | Untested | Untested | — |
+| [Crashland](https://www.meta.com/experiences/1884760688319818/) | Meta Quest Store; 2.007 | ✅ | Untested | Untested | Untested | Yes |
+| [Crazy Kung Fu](https://www.meta.com/experiences/3846153838783795/) | Meta Quest Store | Untested | ✅ | Untested | Untested | No |
+| [Creed: Rise to Glory](https://www.meta.com/experiences/2366245336750543/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Crisis Brigade 2 reloaded](https://www.meta.com/experiences/5081572398619813/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Deadly Delivery](https://www.meta.com/experiences/8778947438836641/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | No |
 | [Demeo](https://www.meta.com/experiences/3634830803298285/) | Meta Quest Store; 1.42.40696 | ✅ | ✅ | Untested | Untested | No |
 | [Demeo Battles](https://www.meta.com/experiences/4189524851131699/) | Meta Quest Store; 2.12.40733 | ✅ | Untested | Untested | Untested | No |
-| Dreadhalls | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| Dungeons of Eternity | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
+| [Dreadhalls](https://www.meta.com/experiences/2128482130504783/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Dungeons of Eternity](https://www.meta.com/experiences/6341779295861881/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Elixir](https://www.meta.com/experiences/3793077684043441/) | Meta Quest Store; 0.1.2400 | ✅ | ✅ | Untested | Untested | Yes |
 | [Epic Roller Coasters](https://www.meta.com/experiences/2299465166734471/) | Meta Quest Store; 8.53.04 | ✅ | ✅ | Untested | Untested | No |
-| Escape Simulator | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| Espire 2 | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
+| [Escape Simulator](https://www.meta.com/experiences/6960826027306377/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Espire 2](https://www.meta.com/experiences/3529713943716002/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
 | [Exoshock](https://www.meta.com/experiences/9912140795471966/) | Meta Quest Store; 213 | ⚠️ | Untested | Untested | Untested | No |
-| [Fearing Gorilla](https://www.meta.com/experiences/1198946609964251/) | Meta Quest Store; 4.26 | ❌ | ❌ | ❌ | ❌ | — |
+| [Fearing Gorilla](https://www.meta.com/experiences/1198946609964251/) | Meta Quest Store; 4.26 | ❌ | ❌ | ❌ | ❌ | Yes |
 | [First Contact](https://www.meta.com/experiences/2188021891257542/) | Meta Quest Store; 1.12 | ✅ | ✅ | Untested | Untested | Yes |
 | [First Encounters](https://www.meta.com/experiences/6236169136472090/) | Meta Quest Store; 1148 | ✅ | Untested | Untested | Untested | Yes |
-| First Steps | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
-| A Fisherman's Tale | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| A Fisherman's Tale 2 | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| Flight Unlimited VR | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
-| FLY | Meta Quest Store | ❌ | ❌ | ❌ | ❌ | — |
-| Fruit Golf | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
-| Fruit Ninja | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| [Fumblers](https://www.meta.com/experiences/1361780747013364/) | Meta Quest Store; 0.0.3 | ✅ | Untested | Untested | Untested | — |
-| [Ghost Giant](https://www.meta.com/experiences/2366136696841248/) | Meta Quest Store; 1.0.32 | ✅ | Untested | Untested | Untested | No |
-| Ghost Town | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| Ghostbusters: Rise of the Ghost Lord | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| GILLA | Meta Quest Store | ❌ | ❌ | ❌ | ❌ | — |
-| Good & Evil | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
-| [Gorilla Royale](https://www.meta.com/experiences/7144240162286747/) | Meta Quest Store; 1.1.12.4.1 | ✅ | Untested | Untested | Untested | — |
+| [First Steps](https://www.meta.com/experiences/1863547050392688/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
+| [A Fisherman's Tale](https://www.meta.com/experiences/2299967930057156/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [A Fisherman's Tale 2](https://www.meta.com/experiences/4543286815791830/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Flight Unlimited VR](https://www.meta.com/experiences/10048506838538799/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
+| [FLY](https://www.meta.com/experiences/6392501587470497/) | Meta Quest Store | ❌ | ❌ | ❌ | ❌ | Yes |
+| [Fruit Golf](https://www.meta.com/experiences/3580596948703548/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Fruit Ninja](https://www.meta.com/experiences/2215140511885250/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Fumblers](https://www.meta.com/experiences/1361780747013364/) | Meta Quest Store; 0.0.3 | ✅ | Untested | Untested | Untested | Yes |
+| [Ghost Giant](https://www.meta.com/experiences/2366136696841248/) | Meta Quest Store; 1.0.32 | ✅ | Untested | Untested | Untested | Yes |
+| [Ghost Town](https://www.meta.com/experiences/9531494193591052/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Ghostbusters: Rise of the Ghost Lord](https://www.meta.com/experiences/4746232908818706/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
+| [GILLA](https://www.meta.com/experiences/1440338659156877/) | Meta Quest Store | ❌ | ❌ | ❌ | ❌ | Yes |
+| [Gorilla Royale](https://www.meta.com/experiences/7144240162286747/) | Meta Quest Store; 1.1.12.4.1 | ✅ | Untested | Untested | Untested | Yes |
 | [Gorilla Tag](https://www.meta.com/experiences/4979055762136823/) | Meta Quest Store | ❌ | ❌ | ❌ | ❌ | No |
-| GORN | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [GORN](https://www.meta.com/experiences/3349689215139117/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [GRAB](https://www.meta.com/experiences/4104088956355944/) | Meta Quest Store; 0.82.0 | ✅ | Untested | Untested | Untested | No |
-| Guitar Gods | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
-| Hard Bullet | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| Haymaker | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
-| Hellsweeper VR | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Hard Bullet](https://www.meta.com/experiences/8116626111777808/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Haymaker](https://www.meta.com/experiences/27755215420792039/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
+| [Hellsweeper VR](https://www.meta.com/experiences/3589244014451286/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [HITMAN 3 VR: Reloaded](https://www.meta.com/experiences/8012387035448196/) | Meta Quest Store; 0.0.3469 | ✅ | ✅ | Untested | Untested | Yes |
 | [Home Sports](https://www.meta.com/experiences/8975028309180826/) | Meta Quest Store; 1.2.30089 | ✅ | Untested | Untested | Untested | Yes |
-| [Hot Dogs, Horseshoes & Hand Grenades 2](https://www.meta.com/experiences/26291709480509388/) | Meta Quest Store; 20261119E | ✅ | ✅ | ✅ | Untested | — |
-| The House of Da Vinci VR | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| I Am Cat | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| IMMERROCK | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| Into the Radius 2 | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| Iron Strike | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
+| [Hot Dogs, Horseshoes & Hand Grenades 2](https://www.meta.com/experiences/26291709480509388/) | Meta Quest Store; 20261119E | ✅ | ✅ | ✅ | Untested | Yes |
+| [The House of Da Vinci VR](https://www.meta.com/experiences/6074227932599910/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [I Am Cat](https://www.meta.com/experiences/6061406827268889/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [IMMERROCK](https://www.meta.com/experiences/7334845636643834/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
+| [Into the Radius 2](https://www.meta.com/experiences/6605328856182465/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Iron Strike](https://www.meta.com/experiences/6376559029122173/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Job Simulator](https://www.meta.com/experiences/3235570703151406/) | Meta Quest Store; 1.4.0.6515 | ✅ | ✅ | Untested | Untested | No |
-| Journey to Foundation | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| Jurassic World Aftermath Collection | Meta Quest Store | ⚠️ | Untested | Untested | Untested | — |
+| [Journey to Foundation](https://www.meta.com/experiences/4822681107767272/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Jurassic World Aftermath Collection](https://www.meta.com/experiences/2708465082504733/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | Yes |
 | [Kaiju Battle Simulator](https://www.meta.com/experiences/26221957220783646/) | Meta Quest Store; 0.8.5 | ✅ | Untested | Untested | Untested | No |
-| Les Mills Bodycombat | Meta Quest Store | ⚠️ | Untested | Untested | Untested | No |
-| [Lethal Ape](https://www.meta.com/experiences/26271356395816252/) | Meta Quest Store; Lethal Ape 2.0.995 | ⚠️ | Untested | Untested | Untested | — |
-| Lethal Ape Redux | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
+| [Les Mills Bodycombat](https://www.meta.com/experiences/4015163475201433/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | No |
+| [Lethal Ape](https://www.meta.com/experiences/26271356395816252/) | Meta Quest Store; Lethal Ape 2.0.995 | ⚠️ | Untested | Untested | Untested | Yes |
+| [Lethal Ape Redux](https://www.meta.com/experiences/28891150583866181/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
 | [Lies Beneath](https://www.meta.com/experiences/1706349256136062/) | Meta Quest Store; 1.0-55578 | ✅ | Untested | Untested | Untested | Yes |
-| The Lightkeepers: Protect the Lighthouse | Meta Quest Store | ⚠️ | Untested | Untested | Untested | — |
-| Maestro | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| Maid of Sker | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [The Lightkeepers: Protect the Lighthouse](https://www.meta.com/experiences/27856043040707456/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | Yes |
+| [Maestro](https://www.meta.com/experiences/6963344583787383/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Maid of Sker](https://www.meta.com/experiences/24360297030233197/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Marvel's Deadpool VR](https://www.meta.com/experiences/3240283705987790/) | Meta Quest Store; 1.0.40.356975 | ✅ | ✅ | ✅ | Untested | Yes |
 | [Marvel's Iron Man VR](https://www.meta.com/experiences/5017327094985781/) | Meta Quest Store; 0.2.1-443305 | ✅ | ✅ | Untested | Untested | Yes |
 | [Max Mustard](https://www.meta.com/experiences/5269080709783454/) | Meta Quest Store; 1.1.0 | ✅ | Untested | Untested | Untested | No |
-| Medieval Dynasty New Settlement | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| [Mission: ISS](https://www.meta.com/experiences/2094303753986147/) | Meta Quest Store; 2.0.0 | ✅ | Untested | Untested | Untested | — |
-| [MLK: Now is the Time](https://www.meta.com/experiences/4790561384366997/) | Meta Quest Store; 1.0.1-670645-1 | ✅ | Untested | Untested | Untested | — |
+| [Medieval Dynasty New Settlement](https://www.meta.com/experiences/5900444653303887/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
+| [Mission: ISS](https://www.meta.com/experiences/2094303753986147/) | Meta Quest Store; 2.0.0 | ✅ | Untested | Untested | Untested | No |
+| [MLK: Now is the Time](https://www.meta.com/experiences/4790561384366997/) | Meta Quest Store; 1.0.1-670645-1 | ✅ | Untested | Untested | Untested | Yes |
 | [Moss](https://www.meta.com/experiences/1654565391314903/) | Meta Quest Store; 1.0.3.151047 | ✅ | ✅ | Untested | Untested | No |
 | [Moss: Book II](https://www.meta.com/experiences/4395292760584049/) | Meta Quest Store; 1.0.3.149619 | ✅ | ✅ | Untested | Untested | No |
-| Myst | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| Ninja Legends | Meta Quest Store | Untested | ✅ | Untested | Untested | — |
-| [NOPE CHALLENGE](https://www.meta.com/experiences/4209841532432878/) | Meta Quest Store; 1.0.964.7166 | ✅ | Untested | Untested | Untested | — |
+| [Myst](https://www.meta.com/experiences/2719294624823942/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Ninja Legends](https://www.meta.com/experiences/2398880980156491/) | Meta Quest Store | Untested | ✅ | Untested | Untested | No |
+| [NOPE CHALLENGE](https://www.meta.com/experiences/4209841532432878/) | Meta Quest Store; 1.0.964.7166 | ✅ | Untested | Untested | Untested | Yes |
 | [North Star](https://www.meta.com/experiences/28679538058299918/) | Meta Quest Store; 1.0.1 | ✅ | ✅ | Untested | Untested | Yes |
-| On Target VR Darts | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
+| [On Target VR Darts](https://www.meta.com/experiences/4034169883289562/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [On the Morning You Wake (To the End of the World)](https://www.meta.com/experiences/5334662579895130/) | Meta Quest Store; 1.10 | ✅ | Untested | Untested | Untested | No |
-| [Orion Drift](https://www.meta.com/experiences/7181769438517329/) | Meta Quest Store; 1.0.77014 | ❌ | ❌ | ❌ | ❌ | — |
-| Path of the Warrior | Meta Quest Store | Untested | ✅ | Untested | Untested | Yes |
-| Pavlov Shack | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| Pets & Stuff | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
+| [Orion Drift](https://www.meta.com/experiences/7181769438517329/) | Meta Quest Store; 1.0.77014 | ❌ | ❌ | ❌ | ❌ | Yes |
+| [Path of the Warrior](https://www.meta.com/experiences/2032870023439846/) | Meta Quest Store | Untested | ✅ | Untested | Untested | Yes |
+| [Pavlov Shack](https://www.meta.com/experiences/2443267419018232/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Pets & Stuff](https://www.meta.com/experiences/7818625474831202/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Pickleball One](https://www.meta.com/experiences/5276176159145627/) | Meta Quest Store; 2.17.21 | ✅ | Untested | Untested | Untested | Yes |
-| Pinball FX VR | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| Pinball Universe VR | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
-| Pistol Whip | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Pinball FX VR](https://www.meta.com/experiences/7255396864545733/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
+| [Pinball Universe VR](https://www.meta.com/experiences/1166548673213683/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
+| [Pistol Whip](https://www.meta.com/experiences/2104963472963790/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [POPULATION: ONE](https://www.meta.com/experiences/2564158073609422/) | Meta Quest Store | ❌ | ❌ | ❌ | ❌ | No |
 | [Puzzling Places](https://www.meta.com/experiences/3931148300302917/) | Meta Quest Store; 2.14 | ✅ | ✅ | Untested | Untested | No |
-| Reach | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Reach](https://www.meta.com/experiences/9707487579328855/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Resident Evil 4](https://www.meta.com/experiences/2637179839719680/) | Meta Quest Store; 2.3 | ✅ | ✅ | ✅ | Untested | Yes |
-| Riven | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Riven](https://www.meta.com/experiences/6499813506711202/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Roblox](https://www.meta.com/experiences/5804350719675181/) | Meta Quest Store; 2.747.1485 | ❌ | ❌ | ❌ | ❌ | No |
-| Robo Recall: Unplugged | Meta Quest Store | ✅ | ✅ | ✅ | Untested | Yes |
-| RUMBLE | Meta Quest Store | ⚠️ | Untested | Untested | Untested | No |
-| Sairento VR: Untethered | Meta Quest Store | Untested | ✅ | Untested | Untested | No |
-| Sea-Monkeys VR | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
+| [Robo Recall: Unplugged](https://www.meta.com/experiences/1906871599408213/) | Meta Quest Store | ✅ | ✅ | ✅ | Untested | Yes |
+| [RUMBLE](https://www.meta.com/experiences/24375141285456755/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | No |
+| [Sairento VR: Untethered](https://www.meta.com/experiences/2299215130112875/) | Meta Quest Store | Untested | ✅ | Untested | Untested | No |
 | [Shadow Point](https://www.meta.com/experiences/2088119334554800/) | Meta Quest Store; 1.4 | ✅ | ✅ | Untested | Untested | Yes |
 | [Sid Meier's Civilization VII - VR](https://www.meta.com/experiences/5781689118524197/) | Meta Quest Store; Development 181488137 final release | ✅ | Untested | Untested | Untested | Yes |
-| Skydance's BEHEMOTH | Meta Quest Store | ⚠️ | Untested | Untested | Untested | No |
-| Space Pirate Trainer DX | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| Spatial Mailbox | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
-| Split Second | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
+| [Skydance's BEHEMOTH](https://www.meta.com/experiences/5767635983306831/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | No |
+| [Space Pirate Trainer DX](https://www.meta.com/experiences/1663790613725314/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Spatial Mailbox](https://www.meta.com/experiences/9146278305451259/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
+| [Split Second](https://www.meta.com/experiences/7999489123397026/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Star Wars: Tales from the Galaxy's Edge](https://www.meta.com/experiences/3484270071659289/) | Meta Quest Store; 1.1.9 | ✅ | Untested | Untested | Untested | Yes |
-| Starworn | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
+| [Starworn](https://www.meta.com/experiences/2028125237907572/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
 | [SUPERHOT VR - Demo](https://www.meta.com/experiences/1780841635357133/) | Meta Quest Store; 1.48 | ✅ | Untested | Untested | Untested | No |
-| Supernatural | Meta Quest Store | ✅ | ✅ | Untested | Untested | Yes |
-| [Syberia VR](https://www.meta.com/experiences/6794327920669318/) | Meta Quest Store; 1.0.060 | ✅ | Untested | Untested | Untested | — |
+| [Supernatural](https://www.meta.com/experiences/1830168170427369/) | Meta Quest Store | ✅ | ✅ | Untested | Untested | Yes |
+| [Syberia VR](https://www.meta.com/experiences/6794327920669318/) | Meta Quest Store; 1.0.060 | ✅ | Untested | Untested | Untested | Yes |
 | [Theater Elsewhere](https://www.meta.com/experiences/2515021945210953/) | Meta Quest Store; 2.0.141 | ⚠️ | Untested | Untested | Untested | Yes |
-| The Thrill of the Fight | Meta Quest Store | Untested | ✅ | Untested | Untested | No |
-| Triangle Strategy | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
-| UG | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
-| [Ultimate Swing Golf](https://www.meta.com/experiences/5173957905975637/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | — |
-| Undercover | Meta Quest Store | ✅ | Untested | Untested | Untested | — |
-| Underdogs | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [The Thrill of the Fight](https://www.meta.com/experiences/3008315795852749/) | Meta Quest Store | Untested | ✅ | Untested | Untested | No |
+| [Triangle Strategy](https://www.meta.com/experiences/5340130476095884/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
+| [UG](https://www.meta.com/experiences/8485526434899813/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
+| [Ultimate Swing Golf](https://www.meta.com/experiences/5173957905975637/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | Yes |
+| [Undercover](https://www.meta.com/experiences/5202727579844614/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
+| [Underdogs](https://www.meta.com/experiences/5302178529865980/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [V-Speedway](https://www.meta.com/experiences/3927222113966481/) | Meta Quest Store; 1.2.2 | ✅ | ✅ | Untested | Untested | Yes |
-| Vacation Simulator | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Vacation Simulator](https://www.meta.com/experiences/2393300320759737/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Vader Immortal: Episode I](https://www.meta.com/experiences/2108775495884888/) | Meta Quest Store; 1.1.1 | ✅ | ✅ | Untested | Untested | Yes |
 | [Vader Immortal: Episode II](https://www.meta.com/experiences/2223615721048141/) | Meta Quest Store; 2.0.3 | ✅ | ✅ | Untested | Untested | Yes |
 | [Vader Immortal: Episode III](https://www.meta.com/experiences/2426206484098337/) | Meta Quest Store; 3.0.3 | ✅ | ✅ | Untested | Untested | Yes |
-| [Vampire Survivors VR](https://www.meta.com/experiences/7991347610955592/) | Meta Quest Store; 1.0.717 | ✅ | Untested | ✅ | Untested | — |
-| Vampire: The Masquerade - Justice | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| Vibe Punch | Meta Quest Store | ⚠️ | Untested | Untested | Untested | — |
+| [Vampire Survivors VR](https://www.meta.com/experiences/7991347610955592/) | Meta Quest Store; 1.0.717 | ✅ | Untested | ✅ | Untested | Yes |
+| [Vampire: The Masquerade - Justice](https://www.meta.com/experiences/6179032068838054/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Vibe Punch](https://www.meta.com/experiences/6216560218470948/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | Yes |
 | [VRChat](https://www.meta.com/experiences/1856672347794301/) | Meta Quest Store; 2026.4.1p2-1938-565822d00a | ❌ | ❌ | ❌ | ❌ | No |
-| [VRFS: Soccer](https://www.meta.com/experiences/8464137310294097/) | Meta Quest Store; 0.1 | ✅ | Untested | Untested | Untested | — |
+| [VRFS: Soccer](https://www.meta.com/experiences/8464137310294097/) | Meta Quest Store; 0.1 | ✅ | Untested | Untested | Untested | Yes |
 | [The Walking Dead: Saints & Sinners](https://www.meta.com/experiences/2897337400373711/) | Meta Quest Store; build 400355 | ✅ | ✅ | Untested | Untested | No |
-| The Walking Dead: Saints & Sinners - Chapter 2: Retribution | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| [Wander](https://www.meta.com/experiences/2078376005587859/) | Meta Quest Store; 0.3570 | ✅ | Untested | Untested | Untested | No |
-| [Wizherd](https://www.meta.com/experiences/24673981072227472/) | Meta Quest Store; 1.24.669 | ❌ | ❌ | ❌ | ❌ | — |
-| World of Mechs | Meta Quest Store | Untested | ✅ | Untested | Untested | — |
-| [Yeeps](https://www.meta.com/experiences/7276525889052788/) | Meta Quest Store; 2.33.1 | ❌ | ❌ | ❌ | ❌ | — |
+| [The Walking Dead: Saints & Sinners - Chapter 2: Retribution](https://www.meta.com/experiences/5190288877703616/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Wander](https://www.meta.com/experiences/2078376005587859/) | Meta Quest Store; 0.3570 | ✅ | Untested | Untested | Untested | Yes |
+| [Wizherd](https://www.meta.com/experiences/24673981072227472/) | Meta Quest Store; 1.24.669 | ❌ | ❌ | ❌ | ❌ | Yes |
+| [World of Mechs](https://www.meta.com/experiences/4017841368311255/) | Meta Quest Store | Untested | ✅ | Untested | Untested | Yes |
+| [Yeeps](https://www.meta.com/experiences/7276525889052788/) | Meta Quest Store; 2.33.1 | ❌ | ❌ | ❌ | ❌ | Yes |
 
 ## Sideloaded games
 
 | Game | Build tested | Windows | Linux | Steam Frame | Android | Quest exclusive? |
 | --- | --- | --- | --- | --- | --- | --- |
-| Lambda1VR | SideQuest | ✅ | Untested | Untested | Untested | — |
-| Prey VR | SideQuest | ✅ | Untested | Untested | Untested | — |
-| Quake3Quest | SideQuest | ✅ | Untested | Untested | Untested | — |
+| [Lambda1VR](https://github.com/DrBeef/Lambda1VR) | SideQuest | ✅ | Untested | Untested | Untested | No |
+| [Prey VR](https://github.com/lvonasek/PreyVR) | SideQuest | ✅ | Untested | Untested | Untested | No |
+| [Quake3Quest](https://github.com/Team-Beef-Studios/ioq3quest) | SideQuest | ✅ | Untested | Untested | Untested | No |
 
 ## What “Quest exclusive” means here
 
-**Yes** means the title was available only on Meta's platforms (Quest, and Rift on PC), though it may also have versions on non-PC consoles. **No** means it also received an official PC VR release for another headset platform. **—** means not filled in yet. This is separate from whether Venture runs the game's Quest build, which it always does.
+**Yes** means the title was available only on Meta's platforms (Quest, and Rift on PC), though it may also have versions on non-PC consoles. **No** means it also received an official PC VR release for another headset platform. Fan ports of PC games (the sideloaded table) are No. This is separate from whether Venture runs the game's Quest build, which it always does.
 
 ## Imported games
 
@@ -199,7 +195,7 @@ Games added from the **Import** page (from a headset, an APK, a ZIP or a folder)
 2. Find the game, or add a new row in alphabetical order. Copy this line and fill it in:
 
    ```
-   | [Game name](https://www.meta.com/experiences/STORE_ID/) | Meta Quest Store; GAME_VERSION | ✅ | Untested | Untested | Untested | — |
+   | [Game name](https://www.meta.com/experiences/STORE_ID/) | Meta Quest Store; GAME_VERSION | ✅ | Untested | Untested | Untested | Yes or No |
    ```
 
    - **Store link:** open the game on meta.com; the number in the address is the store ID.
