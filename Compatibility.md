@@ -66,7 +66,7 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [Escape Simulator](https://www.meta.com/experiences/6960826027306377/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Espire 1: VR Operative](https://www.meta.com/experiences/2228678273856228/) | Meta Quest Store | Untested | ❌ | Untested | Untested | No |
 | [Espire 2](https://www.meta.com/experiences/3529713943716002/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
-| [Exoshock](https://www.meta.com/experiences/9912140795471966/) | Meta Quest Store; 213 | ⚠️ | Untested | Untested | Untested | No |
+| [Exoshock](https://www.meta.com/experiences/9912140795471966/) | Meta Quest Store; 213 | ❌ | Untested | Untested | Untested | No |
 | [Fearing Gorilla](https://www.meta.com/experiences/1198946609964251/) | Meta Quest Store; 4.26 | ❌ | ❌ | ❌ | ❌ | Yes |
 | [First Contact](https://www.meta.com/experiences/2188021891257542/) | Meta Quest Store; 1.12 | ✅ | ✅ | Untested | Untested | Yes |
 | [First Encounters](https://www.meta.com/experiences/6236169136472090/) | Meta Quest Store; 1148 | ✅ | Untested | Untested | Untested | Yes |
