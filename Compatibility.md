@@ -175,8 +175,6 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 
 ## Community Software
 
-Ports, emulators and mods built by the community. Quest exclusive describes the version listed here: a Quest-only port is Yes even if a different port exists for other headsets.
-
 | Software | Build tested | Windows | Linux | Steam Frame | Android | Quest exclusive? |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Beat Saber mods (Scotland2 mod loader)](https://github.com/sc2ad/scotland2) | Beat Saber 1.40.8 | ✅ | Untested | Untested | Untested | Yes |
