@@ -179,10 +179,12 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | --- | --- | --- | --- | --- | --- | --- |
 | [Beat Saber mods (Scotland2 mod loader)](https://github.com/sc2ad/scotland2) | Beat Saber 1.40.8 | ✅ | Untested | Untested | Untested | Yes |
 | [CitraVR](https://github.com/amwatson/CitraVR) | GitHub | ❌ | ❌ | ❌ | Untested | Yes |
+| [GalaxyQuest](https://github.com/bigmak94/galaxyquest) | GitHub | ✅ | Untested | Untested | Untested | Yes |
 | [Lambda1VR](https://github.com/DrBeef/Lambda1VR) | SideQuest | ✅ | Untested | Untested | Untested | Yes |
 | Max Payne 1 VR | APK | ❌ | ❌ | ❌ | Untested | Yes |
 | [Prey VR](https://github.com/lvonasek/PreyVR) | SideQuest | ✅ | Untested | Untested | Untested | No |
 | [Quake3Quest](https://github.com/Team-Beef-Studios/ioq3quest) | SideQuest | ✅ | Untested | Untested | Untested | Yes |
+| [RE4 VR Definitive Edition](https://www.nexusmods.com/residentevil4/mods/581) | Nexus Mods (OBB mod) | ✅ | Untested | Untested | Untested | Yes |
 | [Red Dead Redemption VR (RDRVR)](https://github.com/Disonomouss/RDRVR) | APK | ❌ | ❌ | ❌ | Untested | Yes |
 | The Simpsons: Hit & Run VR | APK | ✅ | Untested | Untested | Untested | Yes |
 
