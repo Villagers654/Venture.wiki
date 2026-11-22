@@ -64,6 +64,7 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [Elixir](https://www.meta.com/experiences/3793077684043441/) | Meta Quest Store; 0.1.2400 | ✅ | ✅ | Untested | Untested | Yes |
 | [Epic Roller Coasters](https://www.meta.com/experiences/2299465166734471/) | Meta Quest Store; 8.53.04 | ✅ | ✅ | Untested | Untested | No |
 | [Escape Simulator](https://www.meta.com/experiences/6960826027306377/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Espire 1: VR Operative](https://www.meta.com/experiences/2228678273856228/) | Meta Quest Store | Untested | ❌ | Untested | Untested | No |
 | [Espire 2](https://www.meta.com/experiences/3529713943716002/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
 | [Exoshock](https://www.meta.com/experiences/9912140795471966/) | Meta Quest Store; 213 | ⚠️ | Untested | Untested | Untested | No |
 | [Fearing Gorilla](https://www.meta.com/experiences/1198946609964251/) | Meta Quest Store; 4.26 | ❌ | ❌ | ❌ | ❌ | Yes |
