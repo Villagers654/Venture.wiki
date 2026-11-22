@@ -91,6 +91,7 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [HITMAN 3 VR: Reloaded](https://www.meta.com/experiences/8012387035448196/) | Meta Quest Store; 0.0.3469 | ✅ | ✅ | Untested | Untested | Yes |
 | [Home Sports](https://www.meta.com/experiences/8975028309180826/) | Meta Quest Store; 1.2.30089 | ✅ | Untested | Untested | Untested | Yes |
 | [Hot Dogs, Horseshoes & Hand Grenades 2](https://www.meta.com/experiences/26291709480509388/) | Meta Quest Store; 20261119E | ✅ | ✅ | ✅ | Untested | Yes |
+| [Hotel Infinity](https://www.meta.com/experiences/4385842211516163/) | Meta Quest Store; 1.0.26161 | ✅ | Untested | Untested | Untested | Yes |
 | [The House of Da Vinci VR](https://www.meta.com/experiences/6074227932599910/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [I Am Cat](https://www.meta.com/experiences/6061406827268889/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [IMMERROCK](https://www.meta.com/experiences/7334845636643834/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
