@@ -42,6 +42,7 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [Blaston](https://www.meta.com/experiences/2307085352735834/) | Meta Quest Store; 2.3.3.302372 | ✅ | Untested | Untested | Untested | No |
 | [Bogo](https://www.meta.com/experiences/1893756264000446/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
 | [The Boys VR](https://www.meta.com/experiences/5661258417332116/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
+| [Breathedge: Cosmic Cluck](https://www.meta.com/experiences/breathedge-cosmic-cluck/5224724170960261/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
 | [Bulletstorm VR](https://www.meta.com/experiences/6565887093433499/) | Meta Quest Store; 1.4.1 | ✅ | Untested | Untested | Untested | No |
 | [C-Smash VRS](https://www.meta.com/experiences/7255247917854212/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | Yes |
 | [Cactus Cowboy - Plants at War](https://www.meta.com/experiences/5569487753065341/) | Meta Quest Store; 1.2.16 | ✅ | ✅ | Untested | Untested | No |
@@ -64,7 +65,7 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [Elixir](https://www.meta.com/experiences/3793077684043441/) | Meta Quest Store; 0.1.2400 | ✅ | ✅ | Untested | Untested | Yes |
 | [Epic Roller Coasters](https://www.meta.com/experiences/2299465166734471/) | Meta Quest Store; 8.53.04 | ✅ | ✅ | Untested | Untested | No |
 | [Escape Simulator](https://www.meta.com/experiences/6960826027306377/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
-| [Espire 1: VR Operative](https://www.meta.com/experiences/2228678273856228/) | Meta Quest Store | Untested | ❌ | Untested | Untested | No |
+| [Espire 1: VR Operative](https://www.meta.com/experiences/2228678273856228/) | Meta Quest Store | Untested | ✅ | Untested | Untested | No |
 | [Espire 2](https://www.meta.com/experiences/3529713943716002/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
 | [Exoshock](https://www.meta.com/experiences/9912140795471966/) | Meta Quest Store; 213 | ❌ | Untested | Untested | Untested | No |
 | [Fearing Gorilla](https://www.meta.com/experiences/1198946609964251/) | Meta Quest Store; 4.26 | ❌ | ❌ | ❌ | ❌ | Yes |
