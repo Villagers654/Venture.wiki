@@ -87,6 +87,7 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [Gorilla Tag](https://www.meta.com/experiences/4979055762136823/) | Meta Quest Store | ❌ | ❌ | ❌ | ❌ | No |
 | [GORN](https://www.meta.com/experiences/3349689215139117/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [GRAB](https://www.meta.com/experiences/4104088956355944/) | Meta Quest Store; 0.82.0 | ✅ | Untested | Untested | Untested | No |
+| [Vehicle Construction Kit](https://www.meta.com/experiences/27392640393707375/) | Meta Quest Store; 0.16.0 | ❌ | ❌ | ❌ | ❌ | Yes |
 | [Hard Bullet](https://www.meta.com/experiences/8116626111777808/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Haymaker](https://www.meta.com/experiences/27755215420792039/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
 | [Hellsweeper VR](https://www.meta.com/experiences/3589244014451286/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
@@ -219,4 +220,4 @@ If something doesn't work, please also open a [compatibility report](https://git
 
 Use **Upload debug report** in Venture's Settings, or **Report issue** on the banner after a crash. It collects the launcher and game logs from your last launch into one report, uploads it as an unlisted paste and gives you a link. Attach that link when opening a [compatibility report](https://github.com/Villagers654/Venture/issues).
 
-Last updated: November 21, 2026.
+Last updated: November 26, 2026.
