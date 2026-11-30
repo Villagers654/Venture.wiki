@@ -24,7 +24,7 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | Game | Build tested | Windows | Linux | Steam Frame | Android | Quest exclusive? |
 | --- | --- | --- | --- | --- | --- | --- |
 | [1776](https://www.meta.com/experiences/26170503725946338/) | Meta Quest Store; 1.0.1 | ✅ | Untested | Untested | Untested | Yes |
-| [4XVR Video Player](https://www.meta.com/experiences/5936567899722707/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | No |
+| [4XVR Video Player](https://www.meta.com/experiences/5936567899722707/) | Meta Quest Store; 2.1.4 | ✅ | Untested | Untested | Untested | No |
 | [The 7th Guest VR](https://www.meta.com/experiences/5223884527630557/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Accounting+](https://www.meta.com/experiences/1709744419154115/) | Meta Quest Store | Untested | ✅ | Untested | Untested | No |
 | [After the Fall](https://www.meta.com/experiences/2160364850746031/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | No |
