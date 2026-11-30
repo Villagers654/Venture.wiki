@@ -24,6 +24,7 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | Game | Build tested | Windows | Linux | Steam Frame | Android | Quest exclusive? |
 | --- | --- | --- | --- | --- | --- | --- |
 | [1776](https://www.meta.com/experiences/26170503725946338/) | Meta Quest Store; 1.0.1 | ✅ | Untested | Untested | Untested | Yes |
+| [4XVR Video Player](https://www.meta.com/experiences/5936567899722707/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | No |
 | [The 7th Guest VR](https://www.meta.com/experiences/5223884527630557/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Accounting+](https://www.meta.com/experiences/1709744419154115/) | Meta Quest Store | Untested | ✅ | Untested | Untested | No |
 | [After the Fall](https://www.meta.com/experiences/2160364850746031/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | No |
@@ -87,6 +88,11 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [Gorilla Tag](https://www.meta.com/experiences/4979055762136823/) | Meta Quest Store | ❌ | ❌ | ❌ | ❌ | No |
 | [GORN](https://www.meta.com/experiences/3349689215139117/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [GRAB](https://www.meta.com/experiences/4104088956355944/) | Meta Quest Store; 0.82.0 | ✅ | Untested | Untested | Untested | No |
+| [Hyper Bullet](https://www.meta.com/experiences/7579584662170098/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | Yes |
+| [Lumenoir: Video Player, Cinema & Desktop](https://www.meta.com/experiences/1552281053325883/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
+| [Sail](https://www.meta.com/experiences/4861702420530349/) | Meta Quest Store; 1.61.3 | ❌ | Untested | Untested | Untested | No |
+| [Skybox VR Video Player](https://www.meta.com/experiences/2063931653705427/) | Meta Quest Store; 1.2.1 | ✅ | Untested | Untested | Untested | No |
+| [Thumper](https://www.meta.com/experiences/1854124104686464/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Vehicle Construction Kit](https://www.meta.com/experiences/27392640393707375/) | Meta Quest Store; 0.16.0 | ❌ | ❌ | ❌ | ❌ | Yes |
 | [Hard Bullet](https://www.meta.com/experiences/8116626111777808/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Haymaker](https://www.meta.com/experiences/27755215420792039/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
