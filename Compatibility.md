@@ -86,7 +86,8 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [GILLA](https://www.meta.com/experiences/1440338659156877/) | Meta Quest Store | ❌ | ❌ | ❌ | ❌ | Yes |
 | [Gorilla Royale](https://www.meta.com/experiences/7144240162286747/) | Meta Quest Store; 1.1.12.4.1 | ✅ | ✅ | Untested | Untested | Yes |
 | [Gorilla Tag](https://www.meta.com/experiences/4979055762136823/) | Meta Quest Store | ❌ | ❌ | ❌ | ❌ | No |
-| [GORN](https://www.meta.com/experiences/3349689215139117/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [GORN](https://www.meta.com/experiences/3349689215139117/) | Meta Quest Store | ✅ | ✅ | Untested | Untested | No |
+| [GORN 2](https://www.meta.com/experiences/gorn-2/7525358220915248//) | Meta Quest Store | Untested | ✅ | Untested | Untested | No |
 | [GRAB](https://www.meta.com/experiences/4104088956355944/) | Meta Quest Store; 0.82.0 | ✅ | Untested | Untested | Untested | No |
 | [Hyper Bullet](https://www.meta.com/experiences/7579584662170098/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | Yes |
 | [Lumenoir: Video Player, Cinema & Desktop](https://www.meta.com/experiences/1552281053325883/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
@@ -104,7 +105,7 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [The House of Da Vinci VR](https://www.meta.com/experiences/6074227932599910/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [I Am Cat](https://www.meta.com/experiences/6061406827268889/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [IMMERROCK](https://www.meta.com/experiences/7334845636643834/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
-| [iGore Lab Assistant](https://www.meta.com/experiences/igore-lab-assistant/26535121336160120/) | Meta Quest Store; 0.0.70 | Untested | ✅ | Untested | Untested | No |
+| [iGore Lab Assistant](https://www.meta.com/experiences/igore-lab-assistant/26535121336160120/) | Meta Quest Store; 0.0.70 | Untested | ✅ | Untested | Untested | Yes |
 | [Into the Radius 2](https://www.meta.com/experiences/6605328856182465/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Iron Strike](https://www.meta.com/experiences/6376559029122173/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Job Simulator](https://www.meta.com/experiences/3235570703151406/) | Meta Quest Store; 1.4.0.6515 | ✅ | ✅ | Untested | Untested | No |
@@ -134,7 +135,7 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [On the Morning You Wake (To the End of the World)](https://www.meta.com/experiences/5334662579895130/) | Meta Quest Store; 1.10 | ✅ | Untested | Untested | Untested | No |
 | [Orion Drift](https://www.meta.com/experiences/7181769438517329/) | Meta Quest Store; 1.0.77014 | ❌ | ❌ | ❌ | ❌ | Yes |
 | [Path of the Warrior](https://www.meta.com/experiences/2032870023439846/) | Meta Quest Store | Untested | ✅ | Untested | Untested | Yes |
-| [Pavlov Shack](https://www.meta.com/experiences/2443267419018232/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| [Pavlov Shack](https://www.meta.com/experiences/2443267419018232/) | Meta Quest Store | ✅ | ⚠️ | Untested | Untested | No |
 | [Pets & Stuff](https://www.meta.com/experiences/7818625474831202/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Pickleball One](https://www.meta.com/experiences/5276176159145627/) | Meta Quest Store; 2.17.21 | ✅ | Untested | Untested | Untested | Yes |
 | [Pinball FX VR](https://www.meta.com/experiences/7255396864545733/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
