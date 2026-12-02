@@ -84,7 +84,7 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [Ghost Town](https://www.meta.com/experiences/9531494193591052/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Ghostbusters: Rise of the Ghost Lord](https://www.meta.com/experiences/4746232908818706/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
 | [GILLA](https://www.meta.com/experiences/1440338659156877/) | Meta Quest Store | ❌ | ❌ | ❌ | ❌ | Yes |
-| [Gorilla Royale](https://www.meta.com/experiences/7144240162286747/) | Meta Quest Store; 1.1.12.4.1 | ✅ | Untested | Untested | Untested | Yes |
+| [Gorilla Royale](https://www.meta.com/experiences/7144240162286747/) | Meta Quest Store; 1.1.12.4.1 | ✅ | ✅ | Untested | Untested | Yes |
 | [Gorilla Tag](https://www.meta.com/experiences/4979055762136823/) | Meta Quest Store | ❌ | ❌ | ❌ | ❌ | No |
 | [GORN](https://www.meta.com/experiences/3349689215139117/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [GRAB](https://www.meta.com/experiences/4104088956355944/) | Meta Quest Store; 0.82.0 | ✅ | Untested | Untested | Untested | No |
@@ -112,8 +112,8 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [Jurassic World Aftermath Collection](https://www.meta.com/experiences/2708465082504733/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | Yes |
 | [Kaiju Battle Simulator](https://www.meta.com/experiences/26221957220783646/) | Meta Quest Store; 0.8.5 | ✅ | Untested | Untested | Untested | No |
 | [Les Mills Bodycombat](https://www.meta.com/experiences/4015163475201433/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | No |
-| [Lethal Ape](https://www.meta.com/experiences/26271356395816252/) | Meta Quest Store; Lethal Ape 2.0.995 | ⚠️ | Untested | Untested | Untested | Yes |
-| [Lethal Ape Redux](https://www.meta.com/experiences/28891150583866181/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
+| [Lethal Ape](https://www.meta.com/experiences/26271356395816252/) | Meta Quest Store; Lethal Ape 2.0.995 | ⚠️ | ❌ | Untested | Untested | Yes |
+| [Lethal Ape Redux](https://www.meta.com/experiences/28891150583866181/) | Meta Quest Store | ✅ | ❌ | Untested | Untested | Yes |
 | [Lies Beneath](https://www.meta.com/experiences/1706349256136062/) | Meta Quest Store; 1.0-55578 | ✅ | Untested | Untested | Untested | Yes |
 | [The Lightkeepers: Protect the Lighthouse](https://www.meta.com/experiences/27856043040707456/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | Yes |
 | [Maestro](https://www.meta.com/experiences/6963344583787383/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
