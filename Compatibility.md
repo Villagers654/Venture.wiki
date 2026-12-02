@@ -2,7 +2,7 @@
 
 Results are listed separately for each system Venture runs on. They can vary with the OpenXR runtime, driver, GPU and game updates.
 
-- **PC**: Venture on a Windows or Linux PC, with any PC VR headset (including a Steam Frame or a Quest streaming from the PC).
+- **PC**: Venture on a Windows or Linux PC, with any PC VR headset.
 - **Frame**: Venture running on the Steam Frame itself (the Linux arm64 download, experimental).
 - **Android**: Venture's APK running on an Android headset such as a Pico or Pimax (experimental).
 
@@ -14,7 +14,7 @@ Results are listed separately for each system Venture runs on. They can vary wit
 | --- | --- |
 | ✅ | Runs: renders its 3D scenes and plays. A full playthrough is not required. |
 | ⚠️ | Runs, with a known problem (for example a graphics glitch or a crash part way in). |
-| ❌ | Does not work. Usually an online login, anticheat or store check that needs a real Quest; Venture doesn't bypass those. |
+| ❌ | Does not work. Usually an anticheat. |
 | Untested | Nobody has reported it on that system yet. |
 
 A ✅ comes from our own tests, players' debug reports, or community contributions.
@@ -216,7 +216,7 @@ Games made for the Samsung Gear VR and Oculus Go. Venture shows the ones you own
 
 ## What “Quest exclusive” means here
 
-**Yes** means the title was available only on Meta's platforms (Quest, and Rift on PC), though it may also have versions on non-PC consoles. **No** means it also received an official PC VR release for another headset platform.
+**Yes** means the title was available only on Meta's platforms (Quest, and Rift on PC), though it may also have versions on non-PC consoles (i.e., PSVR2). **No** means it also received an official PC VR release for another headset platform.
 
 ## Imported games
 
