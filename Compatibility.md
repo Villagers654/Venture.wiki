@@ -104,6 +104,7 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [The House of Da Vinci VR](https://www.meta.com/experiences/6074227932599910/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [I Am Cat](https://www.meta.com/experiences/6061406827268889/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [IMMERROCK](https://www.meta.com/experiences/7334845636643834/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
+| [iGore Lab Assistant](https://www.meta.com/experiences/igore-lab-assistant/26535121336160120/) | Meta Quest Store; 0.0.70 | Untested | ✅ | Untested | Untested | No |
 | [Into the Radius 2](https://www.meta.com/experiences/6605328856182465/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Iron Strike](https://www.meta.com/experiences/6376559029122173/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Job Simulator](https://www.meta.com/experiences/3235570703151406/) | Meta Quest Store; 1.4.0.6515 | ✅ | ✅ | Untested | Untested | No |
