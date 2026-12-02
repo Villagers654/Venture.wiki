@@ -31,6 +31,8 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [Aim XR](https://www.meta.com/experiences/4245506092131005/) | Meta Quest Store; 0.9.15 | ✅ | Untested | Untested | Untested | Yes |
 | [Alcove](https://www.meta.com/experiences/3895528293794893/) | Meta Quest Store; 1.312 | ✅ | Untested | Untested | Untested | Yes |
 | [Animal Company](https://www.meta.com/experiences/7190422614401072/) | Meta Quest Store; 1.99.7.4118 | ❌ | ❌ | ❌ | ❌ | No |
+| Annie Amber | Gear VR APK | ❌ | Untested | Untested | Untested | Yes |
+| [Art Plunge](https://www.meta.com/experiences/1358025144231073/) | Gear VR APK | ❌ | Untested | Untested | Untested | No |
 | [Asgard's Wrath 2](https://www.meta.com/experiences/2603836099654226/) | Meta Quest Store; 12.1.1689309 | ✅ | ✅ | Untested | Untested | Yes |
 | [Assassin's Creed Nexus VR](https://www.meta.com/experiences/5812519008825194/) | Meta Quest Store; MAIN.450412.207706.final | ✅ | ✅ | Untested | Untested | Yes |
 | [Attack on Titan VR: Unbreakable](https://www.meta.com/experiences/6103719433003732/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
@@ -58,6 +60,9 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [Crazy Kung Fu](https://www.meta.com/experiences/3846153838783795/) | Meta Quest Store | Untested | ✅ | Untested | Untested | No |
 | [Creed: Rise to Glory](https://www.meta.com/experiences/2366245336750543/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
 | [Crisis Brigade 2 reloaded](https://www.meta.com/experiences/5081572398619813/) | Meta Quest Store | ✅ | Untested | Untested | Untested | No |
+| CubeyTube | Gear VR APK | ❌ | Untested | Untested | Untested | Yes |
+| Darknet | Gear VR APK | ❌ | Untested | Untested | Untested | No |
+| Dead and Buried | Gear VR APK | ❌ | Untested | Untested | Untested | Yes |
 | [Deadly Delivery](https://www.meta.com/experiences/8778947438836641/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | No |
 | [Demeo](https://www.meta.com/experiences/3634830803298285/) | Meta Quest Store; 1.42.40696 | ✅ | ✅ | Untested | Untested | No |
 | [Demeo Battles](https://www.meta.com/experiences/4189524851131699/) | Meta Quest Store; 2.12.40733 | ✅ | Untested | Untested | Untested | No |
@@ -89,7 +94,9 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [GORN](https://www.meta.com/experiences/3349689215139117/) | Meta Quest Store | ✅ | ✅ | Untested | Untested | No |
 | [GORN 2](https://www.meta.com/experiences/gorn-2/7525358220915248//) | Meta Quest Store | Untested | ✅ | Untested | Untested | No |
 | [GRAB](https://www.meta.com/experiences/4104088956355944/) | Meta Quest Store; 0.82.0 | ✅ | Untested | Untested | Untested | No |
+| [Guided Meditation VR](https://www.meta.com/experiences/929143807179080/) | Meta Quest Store (Gear VR and Go); 3.1.42 | ❌ | Untested | Untested | Untested | No |
 | [Hyper Bullet](https://www.meta.com/experiences/7579584662170098/) | Meta Quest Store | ⚠️ | Untested | Untested | Untested | Yes |
+| [Land's End](https://www.meta.com/experiences/940410229366998/) | Gear VR APK | ❌ | Untested | Untested | Untested | Yes |
 | [Lumenoir: Video Player, Cinema & Desktop](https://www.meta.com/experiences/1552281053325883/) | Meta Quest Store | ✅ | Untested | Untested | Untested | Yes |
 | [Sail](https://www.meta.com/experiences/4861702420530349/) | Meta Quest Store; 1.61.3 | ❌ | Untested | Untested | Untested | No |
 | [Skybox VR Video Player](https://www.meta.com/experiences/2063931653705427/) | Meta Quest Store; 1.2.1 | ✅ | Untested | Untested | Untested | No |
