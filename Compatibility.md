@@ -121,7 +121,7 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [Kaiju Battle Simulator](https://www.meta.com/experiences/26221957220783646/) | Meta Quest Store; 0.8.5 | ✅ | Untested | Untested | No |
 | [Les Mills Bodycombat](https://www.meta.com/experiences/4015163475201433/) | Meta Quest Store | ⚠️ | Untested | Untested | No |
 | [Lethal Ape](https://www.meta.com/experiences/26271356395816252/) | Meta Quest Store; Lethal Ape 2.0.995 | ⚠️ | Untested | Untested | Yes |
-| [Lethal Ape Redux](https://www.meta.com/experiences/28891150583866181/) | Meta Quest Store | ⚠️ | Untested | Untested | Yes |
+| [Lethal Ape Redux](https://www.meta.com/experiences/28891150583866181/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
 | [Lies Beneath](https://www.meta.com/experiences/1706349256136062/) | Meta Quest Store; 1.0-55578 | ✅ | Untested | Untested | Yes |
 | [The Lightkeepers: Protect the Lighthouse](https://www.meta.com/experiences/27856043040707456/) | Meta Quest Store | ⚠️ | Untested | Untested | Yes |
 | [Maestro](https://www.meta.com/experiences/6963344583787383/) | Meta Quest Store | ✅ | Untested | Untested | No |
@@ -142,7 +142,7 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [On the Morning You Wake (To the End of the World)](https://www.meta.com/experiences/5334662579895130/) | Meta Quest Store; 1.10 | ✅ | Untested | Untested | No |
 | [Orion Drift](https://www.meta.com/experiences/7181769438517329/) | Meta Quest Store; 1.0.77014 | ❌ | ❌ | ❌ | Yes |
 | [Path of the Warrior](https://www.meta.com/experiences/2032870023439846/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
-| [Pavlov Shack](https://www.meta.com/experiences/2443267419018232/) | Meta Quest Store | ⚠️ | Untested | Untested | No |
+| [Pavlov Shack](https://www.meta.com/experiences/2443267419018232/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Pets & Stuff](https://www.meta.com/experiences/7818625474831202/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Pickleball One](https://www.meta.com/experiences/5276176159145627/) | Meta Quest Store; 2.17.21 | ✅ | Untested | Untested | Yes |
 | [Pinball FX VR](https://www.meta.com/experiences/7255396864545733/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
