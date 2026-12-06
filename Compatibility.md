@@ -58,9 +58,10 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [Crazy Kung Fu](https://www.meta.com/experiences/3846153838783795/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Creed: Rise to Glory](https://www.meta.com/experiences/2366245336750543/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Crisis Brigade 2 reloaded](https://www.meta.com/experiences/5081572398619813/) | Meta Quest Store | ✅ | Untested | Untested | No |
-| [Deadly Delivery](https://www.meta.com/experiences/8778947438836641/) | Meta Quest Store | ⚠️ | Untested | Untested | No |
+| [Deadly Delivery](https://www.meta.com/experiences/8778947438836641/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Demeo](https://www.meta.com/experiences/3634830803298285/) | Meta Quest Store; 1.42.40696 | ✅ | Untested | Untested | No |
 | [Demeo Battles](https://www.meta.com/experiences/4189524851131699/) | Meta Quest Store; 2.12.40733 | ✅ | Untested | Untested | No |
+| [DOWNSHOT](https://www.meta.com/experiences/9166521666722742/) | Meta Quest Store; 0.828 | ✅ | Untested | Untested | Yes |
 | [Dreadhalls](https://www.meta.com/experiences/2128482130504783/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Dungeons of Eternity](https://www.meta.com/experiences/6341779295861881/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Elixir](https://www.meta.com/experiences/3793077684043441/) | Meta Quest Store; 0.1.2400 | ✅ | Untested | Untested | Yes |
@@ -89,10 +90,12 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [GORN](https://www.meta.com/experiences/3349689215139117/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [GORN 2](https://www.meta.com/experiences/gorn-2/7525358220915248//) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [GRAB](https://www.meta.com/experiences/4104088956355944/) | Meta Quest Store; 0.82.0 | ✅ | Untested | Untested | No |
+| Hell Horde | Meta Quest Store | ✅ | Untested | Untested | Yes |
 | [Hyper Bullet](https://www.meta.com/experiences/7579584662170098/) | Meta Quest Store | ⚠️ | Untested | Untested | Yes |
 | [Lumenoir: Video Player, Cinema & Desktop](https://www.meta.com/experiences/1552281053325883/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
 | [Sail](https://www.meta.com/experiences/4861702420530349/) | Meta Quest Store; 1.61.3 | ❌ | Untested | Untested | No |
 | [Skybox VR Video Player](https://www.meta.com/experiences/2063931653705427/) | Meta Quest Store; 1.2.1 | ✅ | Untested | Untested | No |
+| [This guy hates puppies](https://www.meta.com/experiences/1739136860876041/) | Meta Quest Store; 0.0.18 | ✅ | Untested | Untested | Yes |
 | [Thumper](https://www.meta.com/experiences/1854124104686464/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Vehicle Construction Kit](https://www.meta.com/experiences/27392640393707375/) | Meta Quest Store; 0.16.0 | ❌ | ❌ | ❌ | Yes |
 | [Hard Bullet](https://www.meta.com/experiences/8116626111777808/) | Meta Quest Store | ✅ | Untested | Untested | No |
@@ -191,11 +194,18 @@ Games made for the Samsung Gear VR and Oculus Go. Venture shows the ones you own
 
 | Game | Build tested | PC | Frame | Android | Quest exclusive? |
 | --- | --- | --- | --- | --- | --- |
-| [Annie Amber](https://www.meta.com/experiences/1001318569947582/) | Gear VR APK | ❌ | Untested | Untested | Yes |
+| [Annie Amber](https://www.meta.com/experiences/1001318569947582/) | Gear VR APK | ✅ | Untested | Untested | Yes |
 | [Art Plunge](https://www.meta.com/experiences/1358025144231073/) | Gear VR APK | ❌ | Untested | Untested | No |
+| Blade Runner 2049: Replicant Pursuit | Gear VR APK | ❌ | Untested | Untested | Yes |
+| Cerevrum | Gear VR APK | ❌ | Untested | Untested | No |
+| Claro | Gear VR APK | ❌ | Untested | Untested | No |
 | [CubeyTube](https://www.meta.com/experiences/921656151286079/) | Meta Quest Store (Gear VR and Go); 1.0 | ✅ | Untested | Untested | Yes |
 | Darknet | Gear VR APK | ❌ | Untested | Untested | No |
-| Dead and Buried | Gear VR APK | ❌ | Untested | Untested | Yes |
+| Dead and Buried | Gear VR APK | ⚠️ | Untested | Untested | Yes |
+| Drift | Gear VR APK | ✅ | Untested | Untested | No |
+| Easter Rising | Gear VR APK | ❌ | Untested | Untested | Yes |
+| Elevator... to the Moon! | Gear VR APK | ✅ | Untested | Untested | No |
+| Esper | Gear VR APK | ❌ | Untested | Untested | No |
 | [Guided Meditation VR](https://www.meta.com/experiences/929143807179080/) | Meta Quest Store (Gear VR and Go); 3.1.42 | ✅ | Untested | Untested | No |
 | [Land's End](https://www.meta.com/experiences/940410229366998/) | Gear VR APK | ❌ | Untested | Untested | Yes |
 
@@ -228,7 +238,7 @@ Games added from the **Import** page (from a headset, an APK, a ZIP or a folder)
 2. Find the game, or add a new row in alphabetical order. Copy this line and fill it in:
 
    ```
-   | [Game name](https://www.meta.com/experiences/STORE_ID/) | Meta Quest Store; GAME_VERSION | ✅ | Untested | Untested | Untested | Yes or No |
+   | [Game name](https://www.meta.com/experiences/STORE_ID/) | Meta Quest Store; GAME_VERSION | ✅ | Untested | Untested | Yes or No |
    ```
 
    - **Store link:** open the game on meta.com; the number in the address is the store ID.
