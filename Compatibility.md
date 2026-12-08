@@ -190,8 +190,6 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 
 ## Gear VR and Go games
 
-Games made for the Samsung Gear VR and Oculus Go. Venture shows the ones you own in your library and runs them with a host headset, like Quest games.
-
 | Game | Build tested | PC | Frame | Android | Quest exclusive? |
 | --- | --- | --- | --- | --- | --- |
 | [Annie Amber](https://www.meta.com/experiences/1001318569947582/) | Gear VR APK | ✅ | Untested | Untested | Yes |
