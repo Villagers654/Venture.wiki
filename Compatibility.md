@@ -116,6 +116,7 @@ A ✅ comes from our own tests, players' debug reports, or community contributio
 | [Jurassic World Aftermath Collection](https://www.meta.com/experiences/2708465082504733/) | Meta Quest Store | ⚠️ | Untested | Untested | Yes |
 | [Kaiju Battle Simulator](https://www.meta.com/experiences/26221957220783646/) | Meta Quest Store; 0.8.5 | ✅ | Untested | Untested | No |
 | [Les Mills Bodycombat](https://www.meta.com/experiences/4015163475201433/) | Meta Quest Store | ⚠️ | Untested | Untested | No |
+| [Les Mills XR Dance](https://www.meta.com/experiences/6212696172191478/) | Meta Quest Store; 1.5.1 | ✅ | Untested | Untested | Yes |
 | [Lethal Ape](https://www.meta.com/experiences/26271356395816252/) | Meta Quest Store; Lethal Ape 2.0.995 | ❌ | ❌ | ❌ | Yes |
 | [Lethal Ape Redux](https://www.meta.com/experiences/28891150583866181/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
 | [Lies Beneath](https://www.meta.com/experiences/1706349256136062/) | Meta Quest Store; 1.0-55578 | ✅ | Untested | Untested | Yes |
