@@ -220,10 +220,10 @@ A ✅ reflects a play report, a maintainer assessment, or a fix for the reported
 | Software | Build tested | PC | Frame | Android | Quest exclusive? |
 | --- | --- | --- | --- | --- | --- |
 | [Beat Saber mods (Scotland2 mod loader)](https://github.com/sc2ad/scotland2) | Beat Saber 1.40.8 | ✅ | Untested | Untested | Yes |
-| [CitraVR](https://github.com/amwatson/CitraVR) | GitHub | ✅ | ❌ | Untested | Yes |
+| [CitraVR](https://github.com/amwatson/CitraVR) | GitHub | ✅ | Untested | Untested | Yes |
 | [GalaxyQuest](https://github.com/bigmak94/galaxyquest) | GitHub | ✅ | Untested | Untested | Yes |
 | [Lambda1VR](https://github.com/DrBeef/Lambda1VR) | SideQuest | ✅ | Untested | Untested | Yes |
-| Max Payne 1 VR | APK | ❌ | ❌ | Untested | Yes |
+| Max Payne 1 VR | APK | ✅ | Untested | Untested | Yes |
 | [Prey VR](https://github.com/lvonasek/PreyVR) | SideQuest | ✅ | Untested | Untested | No |
 | [Quake3Quest](https://github.com/Team-Beef-Studios/ioq3quest) | SideQuest | ✅ | Untested | Untested | Yes |
 | [RE4 VR Definitive Edition](https://www.nexusmods.com/residentevil4/mods/581) | Nexus Mods (OBB mod) | ✅ | Untested | Untested | Yes |
@@ -269,8 +269,8 @@ Three specific problems remained open in that discussion. **Darknet** rotated th
 
 ### Community software
 
-- **CitraVR** runs on PC ([#29](https://github.com/Villagers654/Venture/issues/29)). Its Android 2D interface needs Layoutlib, which the [Linux build](https://github.com/Villagers654/Venture/blob/bb6dd17c17a55fbafbdc12c65791148044e2774f/.github/workflows/linux.yml) supplies for x86-64 only.
-- **Max Payne 1 VR** couldn’t display its setup screen ([#118](https://github.com/Villagers654/Venture/issues/118)). The newer PC file picker needs a retest. **Red Dead Redemption VR** had a startup fix in alpha 17 ([#123](https://github.com/Villagers654/Venture/issues/123)) and a later Windows failure report ([#251](https://github.com/Villagers654/Venture/issues/251)). Neither port has a confirmed working Frame result.
+- **CitraVR** runs on PC ([#29](https://github.com/Villagers654/Venture/issues/29)). **Max Payne 1 VR** is expected to work on PC with Android 2D support. Neither has a confirmed Steam Frame test.
+- **Red Dead Redemption VR** had a startup fix in alpha 17 ([#123](https://github.com/Villagers654/Venture/issues/123)) and a later Windows failure report ([#251](https://github.com/Villagers654/Venture/issues/251)). Neither port has a confirmed working Frame result.
 
 ### Tests still needed
 
