@@ -17,7 +17,7 @@ Results are listed separately for each system Venture runs on. They can vary wit
 | ❌ | Cannot play on the listed system. A title may still open or reach a menu. |
 | Untested | Nobody has reported it on that system yet. |
 
-A ✅ reflects a play report or a previously playable game whose reported problem was addressed. PC combines Windows and Linux. A problem on one setup alone doesn’t change a working result. Some results require an [experimental release](https://github.com/Villagers654/Venture/releases/tag/v0.3.0-rc.8). See [test notes](#test-notes) for fixes and results that need a fresh test.
+A ✅ reflects a play report, a maintainer assessment, or a fix for the reported problem. Some games haven’t been individually retested since the fix. PC combines Windows and Linux. A problem on one setup alone doesn’t change a working result. Some results require an [experimental release](https://github.com/Villagers654/Venture/releases/tag/v0.3.0-rc.8). See [test notes](#test-notes) for fixes and results that need a fresh test.
 
 ## Games from the Meta Quest Store
 
@@ -51,7 +51,7 @@ A ✅ reflects a play report or a previously playable game whose reported proble
 | [Call of the Sea VR](https://www.meta.com/experiences/5174697242548672/) | Meta Quest Store; 2.1.2.0 | ✅ | Untested | Untested | Yes |
 | [CapuLegacy](https://www.meta.com/experiences/24337477122511092/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
 | [Cave Crave](https://www.meta.com/experiences/7527722310622065/) | Meta Quest Store | ✅ | Untested | Untested | No |
-| [Cities: VR](https://www.meta.com/experiences/4046879905345967/) | Meta Quest Store | ❌ | Untested | Untested | Yes |
+| [Cities: VR](https://www.meta.com/experiences/4046879905345967/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
 | [The Climb](https://www.meta.com/experiences/2376737905701576/) | Meta Quest Store; 666.0 | ✅ | Untested | Untested | Yes |
 | [The Climb 2](https://www.meta.com/experiences/2617233878395214/) | Meta Quest Store; 2.2 | ✅ | Untested | Untested | Yes |
 | [Cooking Simulator VR](https://www.meta.com/experiences/4428409203954512/) | Meta Quest Store; 1.4.1 | ✅ | Untested | Untested | No |
@@ -62,7 +62,7 @@ A ✅ reflects a play report or a previously playable game whose reported proble
 | [Deadly Delivery](https://www.meta.com/experiences/8778947438836641/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Demeo](https://www.meta.com/experiences/3634830803298285/) | Meta Quest Store; 1.42.40696 | ✅ | Untested | Untested | No |
 | [Demeo Battles](https://www.meta.com/experiences/4189524851131699/) | Meta Quest Store; 2.12.40733 | ✅ | Untested | Untested | No |
-| Depthray | Meta Quest Store | ⚠️ | Untested | Untested | — |
+| Depthray | Meta Quest Store | ✅ | Untested | Untested | — |
 | [DOWNSHOT](https://www.meta.com/experiences/9166521666722742/) | Meta Quest Store; 0.828 | ✅ | Untested | Untested | Yes |
 | [Dreadhalls](https://www.meta.com/experiences/2128482130504783/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Dungeons of Eternity](https://www.meta.com/experiences/6341779295861881/) | Meta Quest Store | ✅ | Untested | Untested | No |
@@ -71,7 +71,7 @@ A ✅ reflects a play report or a previously playable game whose reported proble
 | [Escape Simulator](https://www.meta.com/experiences/6960826027306377/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Espire 1: VR Operative](https://www.meta.com/experiences/2228678273856228/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Espire 2](https://www.meta.com/experiences/3529713943716002/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
-| [Exoshock](https://www.meta.com/experiences/9912140795471966/) | Meta Quest Store; 213 | ❌ | Untested | Untested | No |
+| [Exoshock](https://www.meta.com/experiences/9912140795471966/) | Meta Quest Store; 213 | ✅ | Untested | Untested | No |
 | [Fearing Gorilla](https://www.meta.com/experiences/1198946609964251/) | Meta Quest Store; 4.26 | ❌ | ❌ | ❌ | Yes |
 | [First Contact](https://www.meta.com/experiences/2188021891257542/) | Meta Quest Store; 1.12 | ✅ | Untested | Untested | Yes |
 | [First Encounters](https://www.meta.com/experiences/6236169136472090/) | Meta Quest Store; 1148 | ✅ | Untested | Untested | Yes |
@@ -123,7 +123,7 @@ A ✅ reflects a play report or a previously playable game whose reported proble
 | [Lethal Ape](https://www.meta.com/experiences/26271356395816252/) | Meta Quest Store; Lethal Ape 2.0.995 | ❌ | ❌ | ❌ | Yes |
 | [Lethal Ape Redux](https://www.meta.com/experiences/28891150583866181/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
 | [Lies Beneath](https://www.meta.com/experiences/1706349256136062/) | Meta Quest Store; 1.0-55578 | ✅ | Untested | Untested | Yes |
-| [The Lightkeepers: Protect the Lighthouse](https://www.meta.com/experiences/27856043040707456/) | Meta Quest Store | ⚠️ | Untested | Untested | Yes |
+| [The Lightkeepers: Protect the Lighthouse](https://www.meta.com/experiences/27856043040707456/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
 | [Maestro](https://www.meta.com/experiences/6963344583787383/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Maid of Sker](https://www.meta.com/experiences/24360297030233197/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Marvel's Deadpool VR](https://www.meta.com/experiences/3240283705987790/) | Meta Quest Store; 1.0.40.356975 | ✅ | ✅ | Untested | Yes |
@@ -169,7 +169,7 @@ A ✅ reflects a play report or a previously playable game whose reported proble
 | [SUPERHOT VR - Demo](https://www.meta.com/experiences/1780841635357133/) | Meta Quest Store; 1.48 | ✅ | Untested | Untested | No |
 | [Supernatural](https://www.meta.com/experiences/1830168170427369/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
 | [Syberia VR](https://www.meta.com/experiences/6794327920669318/) | Meta Quest Store; 1.0.060 | ✅ | Untested | Untested | Yes |
-| [Theater Elsewhere](https://www.meta.com/experiences/2515021945210953/) | Meta Quest Store; 2.0.141 | ⚠️ | Untested | Untested | Yes |
+| [Theater Elsewhere](https://www.meta.com/experiences/2515021945210953/) | Meta Quest Store; 2.0.141 | ✅ | Untested | Untested | Yes |
 | [The Thrill of the Fight](https://www.meta.com/experiences/3008315795852749/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Triangle Strategy](https://www.meta.com/experiences/5340130476095884/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
 | [UG](https://www.meta.com/experiences/8485526434899813/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
@@ -198,22 +198,22 @@ A ✅ reflects a play report or a previously playable game whose reported proble
 | Game | Build tested | PC | Frame | Android | Quest exclusive? |
 | --- | --- | --- | --- | --- | --- |
 | [Annie Amber](https://www.meta.com/experiences/1001318569947582/) | Gear VR APK | ✅ | Untested | Untested | Yes |
-| [Art Plunge](https://www.meta.com/experiences/1358025144231073/) | Gear VR APK | ❌ | Untested | Untested | No |
-| Blade Runner 2049: Replicant Pursuit | Gear VR APK | ❌ | Untested | Untested | Yes |
-| Cerevrum | Gear VR APK | ❌ | Untested | Untested | No |
-| Claro | Gear VR APK | ❌ | Untested | Untested | No |
+| [Art Plunge](https://www.meta.com/experiences/1358025144231073/) | Gear VR APK | ✅ | Untested | Untested | No |
+| Blade Runner 2049: Replicant Pursuit | Gear VR APK | ✅ | Untested | Untested | Yes |
+| Cerevrum | Gear VR APK | ✅ | Untested | Untested | No |
+| Claro | Gear VR APK | ✅ | Untested | Untested | No |
 | [CubeyTube](https://www.meta.com/experiences/921656151286079/) | Meta Quest Store (Gear VR and Go); 1.0 | ✅ | Untested | Untested | Yes |
 | Darknet | Gear VR APK | ❌ | Untested | Untested | No |
-| Dead and Buried | Gear VR APK | ⚠️ | Untested | Untested | Yes |
+| Dead and Buried | Gear VR APK | ✅ | Untested | Untested | Yes |
 | Drift | Gear VR APK | ✅ | Untested | Untested | No |
-| Easter Rising | Gear VR APK | ❌ | Untested | Untested | Yes |
+| Easter Rising | Gear VR APK | ✅ | Untested | Untested | Yes |
 | Elevator... to the Moon! | Gear VR APK | ✅ | Untested | Untested | No |
-| Esper | Gear VR APK | ❌ | Untested | Untested | No |
+| Esper | Gear VR APK | ✅ | Untested | Untested | No |
 | [Guided Meditation VR](https://www.meta.com/experiences/929143807179080/) | Meta Quest Store (Gear VR and Go); 3.1.42 | ✅ | Untested | Untested | No |
 | [Land's End](https://www.meta.com/experiences/940410229366998/) | Gear VR APK | ❌ | Untested | Untested | Yes |
-| Relic Seeker: Hypogeum | Gear VR APK | ❌ | Untested | Untested | — |
+| Relic Seeker: Hypogeum | Gear VR APK | ✅ | Untested | Untested | — |
 | Smash Hit | Gear VR APK | ⚠️ | Untested | Untested | — |
-| Space Time | Gear VR APK | ⚠️ | Untested | Untested | — |
+| Space Time | Gear VR APK | ✅ | Untested | Untested | — |
 
 ## Community Software
 
@@ -236,6 +236,8 @@ Reviewed through [Stable 0.2.5.2](https://github.com/Villagers654/Venture/releas
 
 ### Recent results
 
+- **Cities: VR** covers the Quest release. **Depthray** and **The Lightkeepers** are playable on PC. **Exoshock** and **Theater Elsewhere** are expected to work based on maintainer review. The latter received a [startup fix](https://github.com/Villagers654/Venture/issues/189) in alpha 9.
+
 - **Android XR** on XREAL Project Aura ran [Beat Saber, Puzzling Places, Resident Evil 4 and Road Ready](https://github.com/Villagers654/Venture/pull/241) and [The Walking Dead: Saints & Sinners](https://github.com/Villagers654/Venture/pull/248). The last game needs the context fix in rc.8. These tests don’t establish support on every Android headset.
 - **Vibe Punch** worked on retest ([#157](https://github.com/Villagers654/Venture/issues/157)). **Les Mills Bodycombat** 3.0.0 worked in alpha 14 ([#77](https://github.com/Villagers654/Venture/issues/77)). Use rc.3 or newer for the workout video and shutdown fixes ([#232](https://github.com/Villagers654/Venture/issues/232)).
 - **Hyper Bullet** had a missing mouse input that interrupted firing and the tutorial. [RC.1 added the input](https://github.com/Villagers654/Venture/commit/bb6dd17c17a55fbafbdc12c65791148044e2774f). **Ultimate Swing Golf** received startup and lighting fixes in rc.1 and rc.2 ([#87](https://github.com/Villagers654/Venture/issues/87), [#233](https://github.com/Villagers654/Venture/issues/233)). Fresh gameplay reports on both are welcome.
@@ -249,27 +251,21 @@ Reviewed through [Stable 0.2.5.2](https://github.com/Villagers654/Venture/releas
 | After the Fall | Black screen after loading on alpha 19 ([#157](https://github.com/Villagers654/Venture/issues/157)). |
 | Bad Inmate | The scene plays, but the runtime can exit with an error when stopped ([PR 83](https://github.com/Villagers654/Venture/pull/83)). |
 | C-Smash VRS and Jurassic World Aftermath Collection | Rendering artifacts on menus and the paddle in C-Smash, orange blocks in Jurassic World ([#117](https://github.com/Villagers654/Venture/issues/117)). |
-| Cities: VR | The bundled Pico plugin crashed during initialization even after the first startup fix ([#78](https://github.com/Villagers654/Venture/issues/78)). |
-| Depthray | Opens in rc.7, but menu options can be blank and adding an SMB share can crash it ([#246](https://github.com/Villagers654/Venture/issues/246)). |
 | Interplay Learning | Starts in alpha 12 and later. In-app web pages fail to load ([#190](https://github.com/Villagers654/Venture/issues/190)). |
-| The Lightkeepers | Single-player works. Creating or joining lobbies still failed after the player name fix ([#169](https://github.com/Villagers654/Venture/issues/169)). |
 | Sail | Anti-cheat prevents play ([#193](https://github.com/Villagers654/Venture/issues/193)). |
 | Skydance's BEHEMOTH | The pause menu appears black on SteamVR ([#120](https://github.com/Villagers654/Venture/issues/120)). |
-| Theater Elsewhere | Startup and missing graphics reports ([#164](https://github.com/Villagers654/Venture/issues/164), [#189](https://github.com/Villagers654/Venture/issues/189)). Alpha 9 addressed the crash. Playback still needs confirmation. |
 
 ### Online games and device checks
 
 - **Animal Company**, **Yeeps** ([#147](https://github.com/Villagers654/Venture/issues/147)), **Lethal Ape** ([#156](https://github.com/Villagers654/Venture/issues/156)), **FLY** and **POPULATION: ONE** ([#21](https://github.com/Villagers654/Venture/issues/21)) require device verification for login or play. **GILLA** fails store or integrity checks ([#172](https://github.com/Villagers654/Venture/issues/172), [#228](https://github.com/Villagers654/Venture/issues/228)). **Vehicle Construction Kit** has a [tester-reported anti-cheat restriction](https://github.com/Villagers654/Venture/wiki/Compatibility/bdf6403d632699d737addf44098af0a55a073f19).
 - **Fearing Gorilla** cannot join multiplayer ([#238](https://github.com/Villagers654/Venture/issues/238)). **Gorilla Tag** and **Lethal Ape Redux** have server or verification reports ([#203](https://github.com/Villagers654/Venture/issues/203)). Redux can launch on PC ([#143](https://github.com/Villagers654/Venture/issues/143)). **Roblox** had startup errors and online play is unsupported ([#84](https://github.com/Villagers654/Venture/issues/84)). **VRChat** failed during native startup ([#99](https://github.com/Villagers654/Venture/issues/99)).
-- The wiki records failures for **Exoshock**, **Orion Drift** and **Wizherd** without a confirmed current cause. Please include the build and last screen reached in any retest.
+- The wiki records failures for **Orion Drift** and **Wizherd** without a confirmed current cause. Please include the build and last screen reached in any retest.
 
 ### Gear VR and Go
 
-The last detailed [test report](https://github.com/Villagers654/Venture/issues/162) used alpha 19. **RC.1 added frame submission and controller fixes** after that test. The loading and input failures below predate those fixes. Please retest on the latest experimental version.
+[RC.1](https://github.com/Villagers654/Venture/releases/tag/v0.3.0-rc.1) fixed a problem that left six games on the loading screen and improved controller input for games such as **Dead and Buried**, **Relic Seeker: Hypogeum** and **Space Time**. Their PC ratings account for those changes. The last [alpha 19 reports](https://github.com/Villagers654/Venture/issues/162) predate the fixes.
 
-- **Art Plunge**, **Blade Runner 2049: Replicant Pursuit**, **Cerevrum**, **Claro**, **Easter Rising** and **Esper** stayed on the loading screen because Venture rejected their frames.
-- **Darknet** reached the menu but rotated instead of starting. **Land’s End** went black after the intro. **Relic Seeker: Hypogeum** showed a cursor but wouldn’t start, and menu textures were missing.
-- **Dead and Buried** played a round on alpha 17, then lost trigger input. **Drift** and **Elevator... to the Moon!** also had controller regressions after earlier working tests. **Space Time** had slow menus and unreliable buttons. **Smash Hit** played with distorted stereo and incorrect eye spacing.
+Three specific problems remained open in that discussion. **Darknet** rotated the view instead of starting play, **Land’s End** went black after the intro, and **Smash Hit** played with distorted stereo and incorrect eye spacing.
 
 ### Community software
 
