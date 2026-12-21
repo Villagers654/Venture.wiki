@@ -19,7 +19,7 @@ Results are listed separately for each system Venture runs on. They can vary wit
 
 A ✅ reflects a play report, a maintainer assessment, or a fix for the reported problem. Some games haven’t been individually retested since the fix. PC combines Windows and Linux. A problem on one setup alone doesn’t change a working result. Some results require an [experimental release](https://github.com/Villagers654/Venture/releases/tag/v0.3.0-rc.8).
 
-[Quest exclusive?](#what-quest-exclusive-means-here) is **No** if the title had an official PC VR release outside Meta. An asterisk on **Yes** marks a standalone PICO or Steam Frame release.
+[Quest exclusive?](#what-quest-exclusive-means-here) is **No** if the title had an official PC VR release outside Meta. Otherwise, **Yes\*** marks an official Oculus Rift release or a standalone release for PICO or Steam Frame.
 
 ## Games from the Meta Quest Store
 
@@ -56,7 +56,7 @@ Select a title to open its Quest Store page. The current release may differ from
 | [CapuLegacy](https://www.meta.com/experiences/24337477122511092/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
 | [Cave Crave](https://www.meta.com/experiences/7527722310622065/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Cities: VR](https://www.meta.com/experiences/4046879905345967/) | Meta Quest Store | ✅ | Untested | Untested | Yes* |
-| [The Climb](https://www.meta.com/experiences/2376737905701576/) | Meta Quest Store; 666.0 | ✅ | Untested | Untested | Yes |
+| [The Climb](https://www.meta.com/experiences/2376737905701576/) | Meta Quest Store; 666.0 | ✅ | Untested | Untested | Yes* |
 | [The Climb 2](https://www.meta.com/experiences/2617233878395214/) | Meta Quest Store; 2.2 | ✅ | Untested | Untested | Yes |
 | [Cooking Simulator VR](https://www.meta.com/experiences/4428409203954512/) | Meta Quest Store; 1.4.1 | ✅ | Untested | Untested | No |
 | [Crashland](https://www.meta.com/experiences/1884760688319818/) | Meta Quest Store; 2.007 | ✅ | Untested | Untested | Yes* |
@@ -67,7 +67,7 @@ Select a title to open its Quest Store page. The current release may differ from
 | [Demeo](https://www.meta.com/experiences/3634830803298285/) | Meta Quest Store; 1.42.40696 | ✅ | Untested | Untested | No |
 | [Demeo Battles](https://www.meta.com/experiences/4189524851131699/) | Meta Quest Store; 2.12.40733 | ✅ | Untested | Untested | No |
 | [Depthray](https://www.meta.com/experiences/1343679048826072/) | Meta Quest Store | ✅ | Untested | Untested | Yes* |
-| [DOWNSHOT](https://www.meta.com/experiences/9166521666722742/) | Meta Quest Store; 0.828 | ✅ | Untested | Untested | Yes |
+| [DOWNSHOT](https://www.meta.com/experiences/9166521666722742/) | Meta Quest Store; 0.828 | ✅ | Untested | Untested | Yes* |
 | [Dreadhalls](https://www.meta.com/experiences/2128482130504783/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Dungeons of Eternity](https://www.meta.com/experiences/6341779295861881/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Elixir](https://www.meta.com/experiences/3793077684043441/) | Meta Quest Store; 0.1.2400 | ✅ | Untested | Untested | Yes |
@@ -77,9 +77,9 @@ Select a title to open its Quest Store page. The current release may differ from
 | [Espire 2](https://www.meta.com/experiences/3529713943716002/) | Meta Quest Store | ✅ | Untested | Untested | Yes* |
 | [Exoshock](https://www.meta.com/experiences/9912140795471966/) | Meta Quest Store; 213 | ✅ | Untested | Untested | No |
 | [Fearing Gorilla](https://www.meta.com/experiences/1449466714912238/) | Meta Quest Store; 4.26 | ❌ | ❌ | ❌ | Yes |
-| [First Contact](https://www.meta.com/experiences/2188021891257542/) | Meta Quest Store; 1.12 | ✅ | Untested | Untested | Yes |
+| [First Contact](https://www.meta.com/experiences/2188021891257542/) | Meta Quest Store; 1.12 | ✅ | Untested | Untested | Yes* |
 | [First Encounters](https://www.meta.com/experiences/6236169136472090/) | Meta Quest Store; 1148 | ✅ | Untested | Untested | Yes |
-| [First Steps](https://www.meta.com/experiences/1863547050392688/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
+| [First Steps](https://www.meta.com/experiences/1863547050392688/) | Meta Quest Store | ✅ | Untested | Untested | Yes* |
 | [A Fisherman's Tale](https://www.meta.com/experiences/2299967930057156/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [A Fisherman's Tale 2](https://www.meta.com/experiences/4543286815791830/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Flight Unlimited VR](https://www.meta.com/experiences/10048506838538799/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
@@ -126,7 +126,7 @@ Select a title to open its Quest Store page. The current release may differ from
 | [Les Mills XR Dance](https://www.meta.com/experiences/6212696172191478/) | Meta Quest Store; 1.5.1 | ✅ | Untested | Untested | No |
 | [Lethal Ape](https://www.meta.com/experiences/26271356395816252/) | Meta Quest Store; Lethal Ape 2.0.995 | ❌ | ❌ | ❌ | Yes |
 | [Lethal Ape Redux](https://www.meta.com/experiences/28891150583866181/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
-| [Lies Beneath](https://www.meta.com/experiences/1706349256136062/) | Meta Quest Store; 1.0-55578 | ✅ | Untested | Untested | Yes |
+| [Lies Beneath](https://www.meta.com/experiences/1706349256136062/) | Meta Quest Store; 1.0-55578 | ✅ | Untested | Untested | Yes* |
 | [The Lightkeepers: Protect the Lighthouse](https://www.meta.com/experiences/27856043040707456/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
 | [Maestro](https://www.meta.com/experiences/6963344583787383/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Maid of Sker](https://www.meta.com/experiences/24360297030233197/) | Meta Quest Store | ✅ | Untested | Untested | No |
@@ -145,7 +145,7 @@ Select a title to open its Quest Store page. The current release may differ from
 | [On Target VR Darts](https://www.meta.com/experiences/4034169883289562/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [On the Morning You Wake (To the End of the World)](https://www.meta.com/experiences/5334662579895130/) | Meta Quest Store; 1.10 | ✅ | Untested | Untested | Yes* |
 | [Orion Drift](https://www.meta.com/experiences/7181769438517329/) | Meta Quest Store; 1.0.77014 | ❌ | ❌ | ❌ | Yes |
-| [Path of the Warrior](https://www.meta.com/experiences/2032870023439846/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
+| [Path of the Warrior](https://www.meta.com/experiences/2032870023439846/) | Meta Quest Store | ✅ | Untested | Untested | Yes* |
 | [Pavlov Shack](https://www.meta.com/experiences/2443267419018232/) | Meta Quest Store | ✅ | Untested | Untested | Yes* |
 | [Pets & Stuff](https://www.meta.com/experiences/7818625474831202/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Pickleball One](https://www.meta.com/experiences/5276176159145627/) | Meta Quest Store; 2.17.21 | ✅ | Untested | Untested | Yes |
@@ -159,10 +159,10 @@ Select a title to open its Quest Store page. The current release may differ from
 | [Riven](https://www.meta.com/experiences/6499813506711202/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Road Ready](https://www.meta.com/experiences/25840292615574364/) | Meta Quest Store | Untested | Untested | ✅ | Yes |
 | [Roblox](https://www.meta.com/experiences/5804350719675181/) | Meta Quest Store; 2.747.1485 | ❌ | ❌ | ❌ | No |
-| [Robo Recall: Unplugged](https://www.meta.com/experiences/1906871599408213/) | Meta Quest Store | ✅ | ✅ | Untested | Yes |
+| [Robo Recall: Unplugged](https://www.meta.com/experiences/1906871599408213/) | Meta Quest Store | ✅ | ✅ | Untested | Yes* |
 | [RUMBLE](https://www.meta.com/experiences/24375141285456755/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Sairento VR: Untethered](https://www.meta.com/experiences/2299215130112875/) | Meta Quest Store | ✅ | Untested | Untested | Yes* |
-| [Shadow Point](https://www.meta.com/experiences/2088119334554800/) | Meta Quest Store; 1.4 | ✅ | Untested | Untested | Yes |
+| [Shadow Point](https://www.meta.com/experiences/2088119334554800/) | Meta Quest Store; 1.4 | ✅ | Untested | Untested | Yes* |
 | [Sid Meier's Civilization VII - VR](https://www.meta.com/experiences/5781689118524197/) | Meta Quest Store; Development 181488137 final release | ✅ | Untested | Untested | Yes |
 | [Skydance's BEHEMOTH](https://www.meta.com/experiences/5767635983306831/) | Meta Quest Store | ⚠️ | Untested | Untested | No |
 | [Space Pirate Trainer DX](https://www.meta.com/experiences/1663790613725314/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
@@ -182,9 +182,9 @@ Select a title to open its Quest Store page. The current release may differ from
 | [Underdogs](https://www.meta.com/experiences/5302178529865980/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [V-Speedway](https://www.meta.com/experiences/3927222113966481/) | Meta Quest Store; 1.2.2 | ✅ | Untested | Untested | Yes* |
 | [Vacation Simulator](https://www.meta.com/experiences/2393300320759737/) | Meta Quest Store | ✅ | Untested | Untested | No |
-| [Vader Immortal: Episode I](https://www.meta.com/experiences/2108775495884888/) | Meta Quest Store; 1.1.1 | ✅ | Untested | Untested | Yes |
-| [Vader Immortal: Episode II](https://www.meta.com/experiences/2223615721048141/) | Meta Quest Store; 2.0.3 | ✅ | Untested | Untested | Yes |
-| [Vader Immortal: Episode III](https://www.meta.com/experiences/2426206484098337/) | Meta Quest Store; 3.0.3 | ✅ | Untested | Untested | Yes |
+| [Vader Immortal: Episode I](https://www.meta.com/experiences/2108775495884888/) | Meta Quest Store; 1.1.1 | ✅ | Untested | Untested | Yes* |
+| [Vader Immortal: Episode II](https://www.meta.com/experiences/2223615721048141/) | Meta Quest Store; 2.0.3 | ✅ | Untested | Untested | Yes* |
+| [Vader Immortal: Episode III](https://www.meta.com/experiences/2426206484098337/) | Meta Quest Store; 3.0.3 | ✅ | Untested | Untested | Yes* |
 | [Vampire Survivors VR](https://www.meta.com/experiences/7991347610955592/) | Meta Quest Store; 1.0.717 | ✅ | ✅ | Untested | Yes |
 | [Vampire: The Masquerade - Justice](https://www.meta.com/experiences/6179032068838054/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [Vibe Punch](https://www.meta.com/experiences/6216560218470948/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
@@ -210,9 +210,9 @@ Results here cover the Gear VR or Go build. Titles marked **Quest** or **Quest r
 | [Claro](https://www.meta.com/experiences/1809897762383106/) | Gear VR APK | ✅ | Untested | Untested | Yes |
 | [CubeyTube](https://www.meta.com/experiences/921656151286079/) | Meta Quest Store (Gear VR and Go); 1.0 | ✅ | Untested | Untested | Yes |
 | [Darknet](https://www.meta.com/experiences/9440192086040349/) (Quest remaster) | Gear VR APK | ❌ | Untested | Untested | No |
-| [Dead and Buried](https://www.meta.com/experiences/1490394380970763/) | Gear VR APK | ✅ | Untested | Untested | Yes |
-| [Drift](https://www.meta.com/experiences/893462057375013/) | Gear VR APK | ✅ | Untested | Untested | Yes |
-| [Easter Rising](https://www.meta.com/experiences/1045447662230249/) | Gear VR APK | ✅ | Untested | Untested | Yes |
+| [Dead and Buried](https://www.meta.com/experiences/1490394380970763/) | Gear VR APK | ✅ | Untested | Untested | Yes* |
+| [Drift](https://www.meta.com/experiences/893462057375013/) | Gear VR APK | ✅ | Untested | Untested | Yes* |
+| [Easter Rising](https://www.meta.com/experiences/1045447662230249/) | Gear VR APK | ✅ | Untested | Untested | Yes* |
 | [Elevator... to the Moon!](https://www.meta.com/experiences/1679693852044653/) | Gear VR APK | ✅ | Untested | Untested | No |
 | [Esper](https://www.meta.com/experiences/797549690323260/) | Gear VR APK | ✅ | Untested | Untested | No |
 | [Guided Meditation VR](https://www.meta.com/experiences/3385318684883998/) (Quest) | Meta Quest Store (Gear VR and Go); 3.1.42 | ✅ | Untested | Untested | No |
@@ -240,8 +240,8 @@ Each title links to the Quest project or mod. Links in **Build tested** open dow
 
 ## What “Quest exclusive” means here
 
-- **Yes** means we found no official PC VR release outside Meta. A Rift or PSVR2 release alone still counts as **Yes**.
-- **Yes\*** means the same, with an official standalone release for PICO or Steam Frame.
+- **Yes** means we found no official PC VR release outside Meta. A PSVR2 release alone still counts as **Yes**.
+- **Yes\*** means the same, with an official release for Oculus Rift or a standalone release for PICO or Steam Frame. Only these three platforms qualify for the asterisk.
 - **No** means the title received an official PC VR release outside Meta, even if it was later delisted.
 
 ## Imported games
@@ -260,7 +260,7 @@ Games added from the **Import** page (from a headset, an APK, a ZIP or a folder)
    - Link the **game name** to its Quest Store page or the maintainer’s Quest project. If a Gear VR or Go game has no Quest release, link its original listing. Leave the title unlinked if you can’t verify the source.
    - **Build:** the game's version, shown on its page in Venture.
    - **PC / Frame / Android:** ✅, ⚠️, ❌ or Untested, following [Status](#status). Change only the system you tested on.
-   - For [Quest exclusive?](#what-quest-exclusive-means-here), check for a PC VR release outside Meta first. Use the asterisk only for a Yes with a standalone PICO or Steam Frame release.
+   - For [Quest exclusive?](#what-quest-exclusive-means-here), check for an official PC VR release outside Meta first. Only mark a **Yes** with an asterisk for Oculus Rift or a standalone release on PICO or Steam Frame.
 3. Write a short summary of what you tested (for example "Linux, Monado, played the first level") and click **Save page**.
 
 If something doesn't work, please also open a [compatibility report](https://github.com/Villagers654/Venture/issues) so it can be fixed.
