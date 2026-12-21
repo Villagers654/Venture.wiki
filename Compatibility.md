@@ -230,52 +230,6 @@ A ✅ reflects a play report, a maintainer assessment, or a fix for the reported
 | [Red Dead Redemption VR (RDRVR)](https://github.com/Disonomouss/RDRVR) | APK | ❌ | ❌ | Untested | Yes |
 | The Simpsons: Hit & Run VR | APK | ✅ | Untested | Untested | Yes |
 
-## Test notes
-
-Reviewed through [Stable 0.2.5.2](https://github.com/Villagers654/Venture/releases/tag/v0.2.5.2) and [Experimental 0.3.0-rc.8](https://github.com/Villagers654/Venture/releases/tag/v0.3.0-rc.8). The build column names the game version when known. Android XR reports did not specify game versions. Later fixes below may postdate the last play test.
-
-### Recent results
-
-- **Cities: VR** covers the Quest release. **Depthray** and **The Lightkeepers** are playable on PC. **Exoshock** and **Theater Elsewhere** are expected to work based on maintainer review. The latter received a [startup fix](https://github.com/Villagers654/Venture/issues/189) in alpha 9.
-
-- **Android XR** on XREAL Project Aura ran [Beat Saber, Puzzling Places, Resident Evil 4 and Road Ready](https://github.com/Villagers654/Venture/pull/241) and [The Walking Dead: Saints & Sinners](https://github.com/Villagers654/Venture/pull/248). The last game needs the context fix in rc.8. These tests don’t establish support on every Android headset.
-- **Vibe Punch** worked on retest ([#157](https://github.com/Villagers654/Venture/issues/157)). **Les Mills Bodycombat** 3.0.0 worked in alpha 14 ([#77](https://github.com/Villagers654/Venture/issues/77)). Use rc.3 or newer for the workout video and shutdown fixes ([#232](https://github.com/Villagers654/Venture/issues/232)).
-- **Hyper Bullet** had a missing mouse input that interrupted firing and the tutorial. [RC.1 added the input](https://github.com/Villagers654/Venture/commit/bb6dd17c17a55fbafbdc12c65791148044e2774f). **Ultimate Swing Golf** received startup and lighting fixes in rc.1 and rc.2 ([#87](https://github.com/Villagers654/Venture/issues/87), [#233](https://github.com/Villagers654/Venture/issues/233)). Fresh gameplay reports on both are welcome.
-- **RUMBLE** had an AMD device-loss report. [0.2.4.1](https://github.com/Villagers654/Venture/releases/tag/v0.2.4.1) addressed a likely cause. **H3VR2** remains playable. The save freeze fix shipped in 0.2.5.2 and rc.7 ([#240](https://github.com/Villagers654/Venture/issues/240)). A separate report concerns game build 20261215C ([#254](https://github.com/Villagers654/Venture/issues/254)).
-- **4XVR** and **Skybox VR** passed playback retests ([#197](https://github.com/Villagers654/Venture/issues/197), [#198](https://github.com/Villagers654/Venture/issues/198)). **Lumenoir** plays video, with a report of incorrect thumbnail colors and some inverted 180° videos ([#196](https://github.com/Villagers654/Venture/issues/196)).
-
-### PC limitations
-
-| Title | Last reported problem |
-| --- | --- |
-| After the Fall | Black screen after loading on alpha 19 ([#157](https://github.com/Villagers654/Venture/issues/157)). |
-| Bad Inmate | The scene plays, but the runtime can exit with an error when stopped ([PR 83](https://github.com/Villagers654/Venture/pull/83)). |
-| C-Smash VRS and Jurassic World Aftermath Collection | Rendering artifacts on menus and the paddle in C-Smash, orange blocks in Jurassic World ([#117](https://github.com/Villagers654/Venture/issues/117)). |
-| Interplay Learning | Starts in alpha 12 and later. In-app web pages fail to load ([#190](https://github.com/Villagers654/Venture/issues/190)). |
-| Sail | Anti-cheat prevents play ([#193](https://github.com/Villagers654/Venture/issues/193)). |
-| Skydance's BEHEMOTH | The pause menu appears black on SteamVR ([#120](https://github.com/Villagers654/Venture/issues/120)). |
-
-### Online games and device checks
-
-- **Animal Company**, **Yeeps** ([#147](https://github.com/Villagers654/Venture/issues/147)), **Lethal Ape** ([#156](https://github.com/Villagers654/Venture/issues/156)), **FLY** and **POPULATION: ONE** ([#21](https://github.com/Villagers654/Venture/issues/21)) require device verification for login or play. **GILLA** fails store or integrity checks ([#172](https://github.com/Villagers654/Venture/issues/172), [#228](https://github.com/Villagers654/Venture/issues/228)). **Vehicle Construction Kit** has a [tester-reported anti-cheat restriction](https://github.com/Villagers654/Venture/wiki/Compatibility/bdf6403d632699d737addf44098af0a55a073f19).
-- **Fearing Gorilla** cannot join multiplayer ([#238](https://github.com/Villagers654/Venture/issues/238)). **Gorilla Tag** and **Lethal Ape Redux** have server or verification reports ([#203](https://github.com/Villagers654/Venture/issues/203)). Redux can launch on PC ([#143](https://github.com/Villagers654/Venture/issues/143)). **Roblox** had startup errors and online play is unsupported ([#84](https://github.com/Villagers654/Venture/issues/84)). **VRChat** failed during native startup ([#99](https://github.com/Villagers654/Venture/issues/99)).
-- The wiki records failures for **Orion Drift** and **Wizherd** without a confirmed current cause. Please include the build and last screen reached in any retest.
-
-### Gear VR and Go
-
-[RC.1](https://github.com/Villagers654/Venture/releases/tag/v0.3.0-rc.1) fixed a problem that left six games on the loading screen and improved controller input for games such as **Dead and Buried**, **Relic Seeker: Hypogeum** and **Space Time**. Their PC ratings account for those changes. The last [alpha 19 reports](https://github.com/Villagers654/Venture/issues/162) predate the fixes.
-
-Three specific problems remained open in that discussion. **Darknet** rotated the view instead of starting play, **Land’s End** went black after the intro, and **Smash Hit** played with distorted stereo and incorrect eye spacing.
-
-### Community software
-
-- **CitraVR** runs on PC ([#29](https://github.com/Villagers654/Venture/issues/29)). **Max Payne 1 VR** is expected to work on PC with Android 2D support. Neither has a confirmed Steam Frame test.
-- **Red Dead Redemption VR** had a startup fix in alpha 17 ([#123](https://github.com/Villagers654/Venture/issues/123)) and a later Windows failure report ([#251](https://github.com/Villagers654/Venture/issues/251)). Neither port has a confirmed working Frame result.
-
-### Tests still needed
-
-[YouTube VR](https://github.com/Villagers654/Venture/issues/226) reached sign-in. [Synth Riders](https://github.com/Villagers654/Venture/pull/241) opened on Android XR. Video playback in YouTube VR and gameplay in Synth Riders still need confirmation. **Men in Black: Most Wanted** received a startup fix ([#237](https://github.com/Villagers654/Venture/issues/237)), **MonkRot** a device-loss fix ([#235](https://github.com/Villagers654/Venture/issues/235)), and **VAIL VR** voice chat changes ([PR 239](https://github.com/Villagers654/Venture/pull/239)). **BONELAB** reports concern a modded Linux install ([#245](https://github.com/Villagers654/Venture/issues/245)).
-
 ## What “Quest exclusive” means here
 
 **—** means availability on other platforms hasn’t been verified. **Yes** means the title was available only on Meta's platforms (Quest, and Rift on PC), though it may also have versions on non-PC consoles (i.e., PSVR2). **No** means it also received an official PC VR release for another headset platform.
