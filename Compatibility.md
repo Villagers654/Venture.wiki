@@ -240,7 +240,7 @@ Each title links to the Quest project or mod. Links in **Build tested** open dow
 
 ## What “Quest exclusive” means here
 
-- **Yes** means we found no official PC VR release outside Meta. A PSVR2 release alone still counts as **Yes**.
+- **Yes** means we found no official PC VR release outside Meta. A PSVR2 release, for example, still counts as **Yes**.
 - **Yes\*** means the same, with an official release for Oculus Rift or a standalone release for PICO or Steam Frame. Only these three platforms qualify for the asterisk.
 - **No** means the title received an official PC VR release outside Meta, even if it was later delisted.
 
