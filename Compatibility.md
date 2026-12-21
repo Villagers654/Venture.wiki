@@ -244,8 +244,6 @@ Each title links to the Quest project or mod. Links in **Build tested** open dow
 - **Yes\*** means the same, with an official standalone release for PICO or Steam Frame.
 - **No** means the title received an official PC VR release outside Meta, even if it was later delisted.
 
-The asterisk describes release availability. The **Frame** column shows how the tested build runs in Venture. Announcements and playtests don’t count as releases. Demos follow the full game. For community software, check the specific port or mod listed.
-
 ## Imported games
 
 Games added from the **Import** page (from a headset, an APK, a ZIP or a folder) run the same way as games installed from your Meta library. A different build of a listed game may not behave like the build tested here.
