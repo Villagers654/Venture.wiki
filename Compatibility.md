@@ -144,6 +144,7 @@ Select a title to open its Quest Store page. The current release may differ from
 | [North Star](https://www.meta.com/experiences/28679538058299918/) | Meta Quest Store; 1.0.1 | ✅ | Untested | Untested | Yes |
 | [On Target VR Darts](https://www.meta.com/experiences/4034169883289562/) | Meta Quest Store | ✅ | Untested | Untested | No |
 | [On the Morning You Wake (To the End of the World)](https://www.meta.com/experiences/5334662579895130/) | Meta Quest Store; 1.10 | ✅ | Untested | Untested | Yes* |
+| [Open Brush](https://www.meta.com/es-es/experiences/3600360710032222/) | Meta Quest Store; 2.34.0 | ✅ | ✅ | Untested | Yes |
 | [Orion Drift](https://www.meta.com/experiences/7181769438517329/) | Meta Quest Store; 1.0.77014 | ❌ | ❌ | ❌ | Yes |
 | [Path of the Warrior](https://www.meta.com/experiences/2032870023439846/) | Meta Quest Store | ✅ | Untested | Untested | Yes* |
 | [Pavlov Shack](https://www.meta.com/experiences/2443267419018232/) | Meta Quest Store | ✅ | Untested | Untested | Yes* |
@@ -164,7 +165,7 @@ Select a title to open its Quest Store page. The current release may differ from
 | [Sairento VR: Untethered](https://www.meta.com/experiences/2299215130112875/) | Meta Quest Store | ✅ | Untested | Untested | Yes* |
 | [Shadow Point](https://www.meta.com/experiences/2088119334554800/) | Meta Quest Store; 1.4 | ✅ | Untested | Untested | Yes* |
 | [Sid Meier's Civilization VII - VR](https://www.meta.com/experiences/5781689118524197/) | Meta Quest Store; Development 181488137 final release | ✅ | Untested | Untested | Yes |
-| [SketchAR](https://www.meta.com/es-es/experiences/9003180923141086/) | Meta Quest Store; 1.13.0| ✅ | ✅ | Untested | Yes |
+| [SketchAR](https://www.meta.com/es-es/experiences/9003180923141086/) | Meta Quest Store; 1.13.0 | ✅ | ✅ | Untested | Yes |
 | [Skydance's BEHEMOTH](https://www.meta.com/experiences/5767635983306831/) | Meta Quest Store | ⚠️ | Untested | Untested | No |
 | [Space Pirate Trainer DX](https://www.meta.com/experiences/1663790613725314/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
 | [Spatial Mailbox](https://www.meta.com/experiences/9146278305451259/) | Meta Quest Store | ✅ | Untested | Untested | Yes |
